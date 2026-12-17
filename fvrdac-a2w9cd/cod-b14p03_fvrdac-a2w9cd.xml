@@ -1,0 +1,1465 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Relectio</title>
+        <author ref="#per-mldc0q">Francisco de Vitoria</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Relectio</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615 (in Báñez, Vol. 3)</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="388"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="fvrdac-a2w9cd"><!-- relectio -->
+        <head xml:id="fvrdac-a2w9cd-Hd1e101">Relectio</head>
+        <head xml:id="fvrdac-a2w9cd-Hd1e103" type="question-title">De augmento caritatis et diminutione</head>
+        <p xml:id="fvrdac-a2w9cd-d1e106"><pb ed="#D" n="388"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>REVERENDI PATRIS
+        </p>
+        <p xml:id="fvrdac-a2w9cd-d1e114"><lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="indent"/> FRATRIS FRANCISCI DE VICTORIA,
+          <lb ed="#D" n="3"/>Ordinis Praedicatorum, sacrae Theologiae in Salmanticensi
+          Academia<lb ed="#D" n="4" break="no"/>quondam Primarij Professoris relectio, de augmento
+          <lb ed="#D" n="5"/>charitatis, &amp; diminutione.
+        </p>
+        <div xml:id="fvrdac-a2w9cd-Dd1e125">
+          <head xml:id="fvrdac-a2w9cd-Hd1e127">Pars 1</head>
+          <head xml:id="fvrdac-a2w9cd-Hd1e129" type="question-title">De augmento caritatis</head>
+          <p xml:id="fvrdac-a2w9cd-d1e132"><cb ed="#D" n="b"/>
+            <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="initial"/> Delegendus locus est Pauli Apostoli
+            <lb ed="#D" n="7"/>Philip. 1. Oro, vt charitas magis ac
+            <lb ed="#D" n="8"/>magis abunder, &amp;c. Relectio habet
+            <lb ed="#D" n="9"/>duas partes. In prima agemus de
+            aug<lb ed="#D" n="10" break="no"/>mento charitatis. In secunda de
+            di<lb ed="#D" n="11" break="no"/>minutione eius. De augmento non omnes
+            quaestio<lb ed="#D" n="12" break="no"/>nes tractare statuimus: neque enim liceret in tam
+            <lb ed="#D" n="13"/>breui tempore. Sed vnam elegimus, quae inter
+            do<lb ed="#D" n="14" break="no"/>ctores celebrior est, &amp; magis ad Theologum
+            spe<lb ed="#D" n="15" break="no"/>ctat: &amp; ea est, an per quemlibet actum charitatis
+            <lb ed="#D" n="16"/>augeatur charitas.
+            <anchor n="1"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e163"><lb ed="#D" n="19" type="fixed=388"/><milestone ed="#D" unit="p" rend="indent"/> Et quidem pro parte affirmatiua arguitur. Quia
+            <lb ed="#D" n="20"/>quilibet actus talis est meritorius gloriae, ergo &amp;
+            <lb ed="#D" n="21"/>gratiae, &amp; per consequens charitatis. Assumptum
+            <lb ed="#D" n="22"/>patet. Quia actus bonus relatus in Deum est bonus
+            <lb ed="#D" n="23"/>&amp; meritorius, vt late tractat D. Thomas1. 2.
+            <anchor n="2"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e179"><lb ed="#D" n="41" type="fixed=388"/><milestone ed="#D" unit="p" rend="indent"/> Consequentia patet. Quia gloria
+            carrespondet<lb ed="#D" n="42" break="no"/>gratice &amp; charitati, ergo si pro tali actu datur
+            ma<lb ed="#D" n="43" break="no"/>ior gloria, ergo maiar gratia &amp; charitas.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e189"><lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Pro parte negatiua arguitur. Quia in agentibus
+            <lb ed="#D" n="45"/>naturalibus agens remissum non agit effectum
+            in<lb ed="#D" n="46" break="no"/>tensiorem, ergo neqactus charitatis remissus auget
+            <lb ed="#D" n="47"/>habitum charitatis intensum. Conseque prob. Quia
+            <lb ed="#D" n="48"/>de spiritualibus &amp; supernaturalibus debemus
+            iudi<lb ed="#D" n="49" break="no"/>care per proportionem ad naturalia, nisi
+            opposi<lb ed="#D" n="50" break="no"/>tum constet testimonio scripturarum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e207"><lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> De quaestione hac est triplex opinio. Prima tenet
+            <lb ed="#D" n="52"/>alterum extremumr, quod scilicet; quolibet actu
+            <lb ed="#D" n="53"/>charitatis quantumcumque remisso augetur
+            chari<lb ed="#D" n="54" break="no"/>tas &amp; gratia. Ista est communis opinio recentiorum,
+            <lb ed="#D" n="55"/>eorum scilicet, qui nominales vocantur, vt est
+            vi<lb ed="#D" n="56" break="no"/>dere apud Gabrielem in 1. dist. 17. quaest. 4. &amp; in 3.
+            <lb ed="#D" n="57"/>d. 23 q. 1. &amp; in eisdem locis apud alios Doctores.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e225"><lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Secunda opinio tenet duo. Primo, quod pro
+            <lb ed="#D" n="59"/>quolibet actu. <anchor n="3"/><lb ed="#D" n="60" type="fixed=388"/>quantumuis remisso datur maior gloria. Secundum
+            <lb ed="#D" n="61"/>quod per actum remissum non augetur charitas
+            <lb ed="#D" n="62"/>aut gratia. Ista opinio est Scoti in 4. dist. 22. q.
+            v<lb ed="#D" n="63" break="no"/>nica &amp; Ricardi in 2. dist. 16.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e242"><cb ed="#D" n="c"/>
+            <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Tertia opinio. <anchor n="4"/>tenet alterum extremum, quae dicit, quod
+            <lb ed="#D" n="68"/>per nullum actum augetur charitas, nisi sit
+            inten<lb ed="#D" n="69" break="no"/>sior ipso habitu charitatis, &amp; per consequens quod
+            <lb ed="#D" n="70"/>Ipro tali actu non datur maior gloria. Ista opinio
+            <lb ed="#D" n="71"/>vel est, vel atribuitur S. Thomae 1. 2. q. 52. art. 3. &amp;
+            <lb ed="#D" n="72"/>2. 2. quaest. 24. art. 6 &amp; in 1. dist. 17. &amp; videtur
+            opi<lb ed="#D" n="73" break="no"/>nio modernorum doctorum in i. dist. 17. quaest. 8.
+            <lb ed="#D" n="74"/>licet fortasse potius sit cum secunda opinione
+            re<lb ed="#D" n="75" break="no"/>citata.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e268"><lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Ex his opinionibus primo volo examinare, quod
+            <lb ed="#D" n="77"/>illis omnibus commune est. Commune autem est
+            <lb ed="#D" n="78"/>ipsis, quod per actum intensiorem augeatur
+            habi<lb ed="#D" n="79" break="no"/>tus charitatis. Circa quod reuocatur in dubium.
+            <anchor n="5"/>an actus intensior
+            <lb ed="#D" n="81"/>habitu augeat habitum secundum totam suam
+            la<lb ed="#D" n="82" break="no"/>titudinem, an solum secundum excessum quem
+            <lb ed="#D" n="83"/>habebat supra habitum. v. g. si habitus est vt
+            qua<lb ed="#D" n="84" break="no"/>tuor, &amp; actus intensior vt octo, an habitus ille
+            au<lb ed="#D" n="85" break="no"/>gebitur per octo gradus, an solum per quatuor.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e292"><lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Et videtur, quod actus intensior augeat habitum
+            <lb ed="#D" n="87"/>secundum rotam suam latitudinem, quia alias non
+            <lb ed="#D" n="88"/>seruaretur debita proportio praemiorum ad merita.
+            <lb ed="#D" n="89"/>Si enim Petrus habeat actum meritorium, vt
+            qua<lb ed="#D" n="90" break="no"/>tuor, &amp; per consequens habitum charitatis &amp;
+            gra<lb ed="#D" n="91" break="no"/>tiae vt quatuor, &amp; postea habeat secundum actum
+            <lb ed="#D" n="92"/>meritorium vt octo, si actus non augeat habitum per
+            <lb ed="#D" n="93"/>totam latitudinem sed solum secundum excessum,
+            <lb ed="#D" n="94"/>sequitur, quod habitus charitatis &amp; gratiae in Petro
+            <lb ed="#D" n="95"/>erit solum vt octo: &amp; cum gloria correspondeat
+            gra<lb ed="#D" n="96" break="no"/>tiae, ctiam erit vt octo, &amp; tamen habebit meritum
+            <lb ed="#D" n="97"/>vt duodecim, ergo gloria est minor meritis.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e322"><lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Si Petrus &amp; Paulus primo habeant
+            <lb ed="#D" n="99"/>meritum vt quatuor &amp; per consequens gratiam vt
+            <lb ed="#D" n="100"/>quatuor, &amp; postea Paulus habeat secundum actum
+            <lb ed="#D" n="101"/>meritorium vt octo, iam secundum hanc
+            opinio<lb ed="#D" n="102" break="no"/>nem gratia Pauli erit solum vt octo, &amp; Petri vt
+            quae<lb ed="#D" n="103" break="no"/>tuor, ergo est proportio dupla, &amp; similis proportio
+            <lb ed="#D" n="104"/>erit in gloria: &amp; tamen meritum Pauli fuit triplum
+            <lb ed="#D" n="105"/>merito Petri, ergo inter illos non seruatur similis
+            <lb ed="#D" n="106"/>proportio inter praemia, quae fuit inter merita.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e344"><lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> In contrarium arguitur. Quia in agentibus
+            na<lb ed="#D" n="108" break="no"/>turalibus agens intensum non auget effectum
+            mi<lb ed="#D" n="109" break="no"/>norem secundum totam suam latitudinem, sed
+            so<lb ed="#D" n="110" break="no"/>lum secundum excessum, ergo ita est in habitibus
+            <lb ed="#D" n="111"/>&amp; in actibus. Antecedens declaratur &amp; probatur.
+            <lb ed="#D" n="112"/>Quia si calefactiuum vt octo applicaretur calido vt
+            <lb ed="#D" n="113"/>¡quatuor non faceret calidum vt duodecim, sed
+            so<lb ed="#D" n="114" break="no"/>lum vt octo. Et quia solutio bona ex parte pendet
+            <lb ed="#D" n="115"/>lex hoc dubio, volo id diligentius examinare. Et
+            <lb ed="#D" n="116"/>pono talem conclusionem.
+            <anchor n="6"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e370"><lb ed="#D" n="118" type="fixed=388"/>Actus intensior non auget habitum per totam
+            <lb ed="#D" n="119"/>suam latitudinem, sed solum secundum excessum, quem
+            <lb ed="#D" n="120"/>habet supra habitum. Ista conclusio probatur
+            pri<lb ed="#D" n="121" break="no"/>mo de habitibus acquisitis. Quia loquendo de
+            ha<pb ed="#D" n="389"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>bitibus <anchor n="7"/>qui sunt
+            <lb ed="#D" n="3"/>in potentia naturali, puta intellectu &amp; appetitu
+            sen<lb ed="#D" n="4" break="no"/>sitiuo, videtur sequi, quod habitus quicunque
+            in<lb ed="#D" n="5" break="no"/>tenditur, semper, ad minus augeatur in duplo,
+            <lb ed="#D" n="6"/>quam prius erat. Quia cum potentia naturalis
+            a<lb ed="#D" n="7" break="no"/>gat semper ex toto conatu, videtur, quod semper
+            <lb ed="#D" n="8"/>actus elicitus ab habitu sit intensior habitu, &amp; per
+            <lb ed="#D" n="9"/>consequens si auget habitum secundum totam
+            <lb ed="#D" n="10"/>suam latitudinem, semper augebit plusquam in
+            <lb ed="#D" n="11"/>duplo: imo videtur sequi, quod per quemlibet
+            a<lb ed="#D" n="12" break="no"/>ctum sequentem augetur habitus plusquam per
+            <lb ed="#D" n="13"/>omnes praecedentes. Patet gradatim discurrendo
+            <lb ed="#D" n="14"/>per actus. Si enim habitus prius sit, vt quatuor,
+            a<lb ed="#D" n="15" break="no"/>ctus sequens ex toto conatu ad minus erit, vt octo,
+            <lb ed="#D" n="16"/>&amp; habitus vt sex, &amp; sequens actus ad minus erit, vt
+            <lb ed="#D" n="17"/>decem, &amp; habitus vt nouemdecim, &amp; sequens
+            a<lb ed="#D" n="18" break="no"/>ctus vt viginti, &amp; habitus vt triginta nouem, &amp; sic
+            <lb ed="#D" n="19"/>consequenter.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e423">Confirmatur. Quia omne agens
+            po<lb ed="#D" n="20" break="no"/>test agere conformiter ad formam, per quam agit,
+            <lb ed="#D" n="21"/>vt calidum vt quatuor potest producere calorem
+            <lb ed="#D" n="22"/>vt quatuor, &amp; lucidum vt quatuor lumen vt
+            qua<lb ed="#D" n="23" break="no"/>tuor, ergo potentia agens per habitum, vt decem
+            <lb ed="#D" n="24"/>ad minus potest producere actum vt decem, &amp; sic
+            <lb ed="#D" n="25"/>potentia mere naturalis semper habet actum ad
+            mi<lb ed="#D" n="26" break="no"/>nus aequalem habitui, &amp; per consequens semper
+            <lb ed="#D" n="27"/>augetur ad minus in duplo Confirmatur secundo.
+            <lb ed="#D" n="28"/>Quia profecto nihil aliud videtur esse babitus, vt
+            <lb ed="#D" n="29"/>decem, quam quod possit producere actum vt
+            de<lb ed="#D" n="30" break="no"/>cem: ergo habitus existens in potentia naturali
+            sem<lb ed="#D" n="31" break="no"/>per producit actum ad minus aeque intensum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e452"><lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Secundo principaliter probatur idem de
+            habi<lb ed="#D" n="33" break="no"/>tu infuso. Quia similiter sequitur, quod si quis agit
+            <lb ed="#D" n="34"/>ex toto conatu, semper augebitur habitus infusus
+            <lb ed="#D" n="35"/>plus, quam in duplo: imo per quemlibet actum
+            se<lb ed="#D" n="36" break="no"/>quentem plusquam per omnes praecedentes. Patet
+            <lb ed="#D" n="37"/>eodem modo sicut prius: quia actus sequens
+            habi<lb ed="#D" n="38" break="no"/>tum ex toto conatu videtur, quod sit intensior
+            habi<lb ed="#D" n="39" break="no"/>tu, ac per consequens quotiescunque auget
+            habi<lb ed="#D" n="40" break="no"/>tum secundum totam suam latitudinem, semper
+            <lb ed="#D" n="41"/>auget habitum plusquam omnes praecedentes.
+            <anchor n="8"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e478"><lb ed="#D" n="44" type="fixed=389"/><milestone ed="#D" unit="p" rend="indent"/> Si enim omnes actus praecedentes fuerint mille
+            <lb ed="#D" n="45"/>graduum, &amp; per consequens actus productus ex
+            ta<lb ed="#D" n="46" break="no"/>li habitu ex toto conatu erit intensior, quam mille
+            <lb ed="#D" n="47"/>graduum, &amp; sic augebit habitum plusquam omnes
+            <lb ed="#D" n="48"/>actus praecedentes. Ex quo iterum sequitur, quod
+            <lb ed="#D" n="49"/>talis actus erit maioris meriti, quam actus
+            praece<lb ed="#D" n="50" break="no"/>dentes, &amp; quod pro quolibet actu sequenti
+            habe<lb ed="#D" n="51" break="no"/>bit quis maiorem gloriam, quam pro omnibus
+            pre<lb ed="#D" n="52" break="no"/>cedentibus, quod omnino videtur absurdum. Neque
+            <lb ed="#D" n="53"/>enim est opinabile, quod Ioannes Baptista, aut etiam
+            <lb ed="#D" n="54"/>beata Virgo per quelibet actum in vltimo vitae suae
+            <lb ed="#D" n="55"/>plus mereretur, quam per omnes praecedentes.
+            <anchor n="9"/>Et certe hoc argumentum ita
+            <lb ed="#D" n="57"/>videtur vrgere, quod non facilis videatur solutio.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e512"><lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Sed tamen potest responderi vno ex tribus
+            mo<lb ed="#D" n="59" break="no"/>dis. Primo potest dici ad argumentum, quod
+            ho<lb ed="#D" n="60" break="no"/>mines communiter non agunt ex toto conatu &amp;
+            <lb ed="#D" n="61"/>per consequens actus non est intensior habitu: &amp; sic
+            <lb ed="#D" n="62"/>ruit id, quod inferebatur. Sed profecto solutio
+            nul<lb ed="#D" n="63" break="no"/>la ex parte satisfacit. Primo, quia saltem aliquando
+            <lb ed="#D" n="64"/>viri perfecti videtur, quod agat ex toto conatu.
+            <lb ed="#D" n="65"/>Item satis magnum inconueniens videtur, quod hoc
+            <lb ed="#D" n="66"/>possit contingere, licet non semper contingat.
+            Ne<lb ed="#D" n="67" break="no"/>que enim rationabiliter esset concedendum, quod
+            <lb ed="#D" n="68"/>Petrus aut Paulus, aut etiam Adam post tot annos
+            <lb ed="#D" n="69"/>non mutato obiecto, neque alijs circunstantijs
+            ha<lb ed="#D" n="70" break="no"/>berent vnam dilectionem Dei, per quam plus
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="71"/>mererentur, quam per omnes actus totius vitae.
+            <anchor n="10"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e549"><lb ed="#D" n="75" type="fixed=389"/><milestone ed="#D" unit="p" rend="indent"/> Et ideo secundo, &amp; apertius dici potest, quod
+            <lb ed="#D" n="76"/>etiam siquis agat ex toto conatu, actus non
+            perue<lb ed="#D" n="77" break="no"/>niet ad totam latitudinem habitus, quando habitus
+            <lb ed="#D" n="78"/>est magnae intensionis, vtpote siquis habeat
+            chari<lb ed="#D" n="79" break="no"/>tatem, vt centum, quantumcumque agat ex toto
+            <lb ed="#D" n="80"/>conatu, non habebit dilectionem vt centum,
+            ne<lb ed="#D" n="81" break="no"/>que forte, vt quinquaginta. Sed neque hoc
+            vide<lb ed="#D" n="82" break="no"/>tur satisfacere. Quia non videtur intelligibile,
+            <lb ed="#D" n="83"/>quare habitus sit vt centum, nisi quia potest
+            pro<lb ed="#D" n="84" break="no"/>ducere actum vt centum, cum habitus dicatur in
+            <lb ed="#D" n="85"/>ordine ad actum, neque est luminosum vt decem,
+            <lb ed="#D" n="86"/>quod non [potest producere lumen vt decem. Et
+            <lb ed="#D" n="87"/>cum quelibet alia forma possit producere effectum
+            <lb ed="#D" n="88"/>secundum totam suam intensionem in subiecto
+            ca<lb ed="#D" n="89" break="no"/>paci, vt de calore, luce, &amp; frigore, patet, quod
+            <lb ed="#D" n="90"/>erit mere voluntarium dicere, quod hoc est
+            singu<lb ed="#D" n="91" break="no"/>lare in habitibus, vt non possint producere effectum
+            <lb ed="#D" n="92"/>aequalem sibi.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e591">Item saltem quilibet talis actus, qui
+            <lb ed="#D" n="93"/>sequeretur ex tali habitu intensissimo, esset
+            incre<lb ed="#D" n="94" break="no"/>dibilis intensionis. Cum enim caeteris paribus ex
+            <lb ed="#D" n="95"/>maiori habitu producatur intensior actus, si
+            quili<lb ed="#D" n="96" break="no"/>bet actus auget habitum secundum totam
+            latutudi<lb ed="#D" n="97" break="no"/>nem, fiet breui tempore habitus ita intensus, vt
+            a<lb ed="#D" n="98" break="no"/>ctus sequens non possit esse, nisi intensissimus. Et
+            <lb ed="#D" n="99"/>maxime quia quanto aliquis magis inclnatur ad
+            <lb ed="#D" n="100"/>aliquem actum, tanto agit cum maiori conatu: &amp;
+            <lb ed="#D" n="101"/>sic cum habitus augeat inclinationem regulariter
+            <lb ed="#D" n="102"/>loquendo, semper erit maior conatus in actu
+            se<lb ed="#D" n="103" break="no"/>quenti, quam in praecedentibus. Et sic dato quod
+            <lb ed="#D" n="104"/>actus sequens non adaequet omnes praecedentes
+            <lb ed="#D" n="105"/>saltem aequiualeret medietati, aut tertiae, aut
+            quar<lb ed="#D" n="106" break="no"/>tae parti actuum omnium praecedentium ipsum,
+            <lb ed="#D" n="107"/>quod non est paruum inconueniens. Et si addas,
+            <lb ed="#D" n="108"/>quod charitas augetur non solum per proprium
+            a<lb ed="#D" n="109" break="no"/>ctum, sed per omnem actum meritorium cuiussibet
+            <lb ed="#D" n="110"/>virtutis: &amp; qualibet etiam virtus inuicem per actus
+            <lb ed="#D" n="111"/>aliarum virtutum: &amp; sic actus auget habitum per
+            <lb ed="#D" n="112"/>totam suam intensionem: Vides, quo progreditur
+            <lb ed="#D" n="113"/>intensio cuiuslibet habitus. Imo videtur similis
+            cal<lb ed="#D" n="114" break="no"/>culatio, qualis solet poni in aceruatione illa
+            vul<lb ed="#D" n="115" break="no"/>gari de ludo latrunculario, aut de granis frumenti.
+            <lb ed="#D" n="116"/>Si quis enim vna die soluerit vnum granum
+            fru<lb ed="#D" n="117" break="no"/>menti, &amp; secunda die duo, &amp; tertia die quatuor. &amp;
+            <lb ed="#D" n="118"/>quarta octo, &amp; sic consequenter, profecto ante
+            fi<lb ed="#D" n="119" break="no"/>nem anni <anchor n="11"/>tam in immensum
+            <lb ed="#D" n="120"/>cresceret multitudo frumenti, vt totus ager
+            Cam<lb ed="#D" n="121" break="no"/>paniae ferre tantum frumenti vno anno non posset,
+            <lb ed="#D" n="122"/>imo neque tota Hispania. <anchor n="12"/><anchor n="13"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e664"><lb ed="#D" n="131" type="fixed=389"/>Similis profecto ratio videtur sequi in proposito,
+            <lb ed="#D" n="132"/>si nuda potentia producat actum vt vnum, &amp;
+            habi<lb ed="#D" n="133" break="no"/>tus fit vt vnum, sequens actus videtur, quod sit vt
+            <lb ed="#D" n="134"/>duo, &amp; habitus vt tria secundum hanc opinionem, &amp;
+            <lb ed="#D" n="135"/>sequens actus vt quatuor, &amp; habitus vt septem: &amp; sic
+            <lb ed="#D" n="136"/>semper qualibet die fit duplo maior totus habitus:
+            <lb ed="#D" n="137"/>&amp; paucis annis, neque cogitari quidem poterit tanta
+            <lb ed="#D" n="138"/>intensio habitus. Item ad minus vitare non
+            possu<lb ed="#D" n="139" break="no"/>mus secundum hanc opinionem, quin saltem in
+            <lb ed="#D" n="140"/>co, qui per longum tempus perseuerat in gratia
+            <pb ed="#D" n="390"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>essent habitus infusi certe plusquam ostendat
+            expe<lb ed="#D" n="2" break="no"/>rientia. Neque enim experiuntur boni tantam in
+            <lb ed="#D" n="3"/>se intensionem habituum, quanta esset in illis, si ad
+            <lb ed="#D" n="4"/>istum modum augerentur. Item si actus essent ita
+            <lb ed="#D" n="5"/>intensi ratione habituum, sequitur maior motus
+            <lb ed="#D" n="6"/>in appetitu sensitiuo, qui naturaliter ex actu
+            volun<lb ed="#D" n="7" break="no"/>tatis mouetur, quam experientia monstrat. Si enim
+            <lb ed="#D" n="8"/>poenitentia infusa esset ita intensa, sicut per hanc
+            <lb ed="#D" n="9"/>rationem oportet esse, etiam de praeteritis &amp;
+            prae<lb ed="#D" n="10" break="no"/>sentibus esset tristitia interior intensissima, &amp;
+            se<lb ed="#D" n="11" break="no"/>queretur intensissimus dolor in appetitu sensitiuo,
+            <lb ed="#D" n="12"/>quod tamen raro Sancti experiuntur.
+            <anchor n="14"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e720"><lb ed="#D" n="16" type="fixed=390"/><milestone ed="#D" unit="p" rend="indent"/> Sed ad hoc argumentum de experientia
+            res<lb ed="#D" n="17" break="no"/>pondent, &amp; est tertia solutio, quod non habemus
+            <lb ed="#D" n="18"/>experientiam de intensione habituum
+            infusorum<lb ed="#D" n="19" break="no"/>sient nec de ipsis habitibus infusis. Sed neque haec
+            <lb ed="#D" n="20"/>solutio sufficit. Primo, quia saltem haberemus
+            ex<lb ed="#D" n="21" break="no"/>perientiam de intensione ipsorum actuum
+            proce<lb ed="#D" n="22" break="no"/>dentium ab habitibus infusis. Et iterum ex actibus
+            <lb ed="#D" n="23"/>virtutum infusarum secundum opinionem omnium
+            <lb ed="#D" n="24"/>aliorum aD. Thoma producuntur, &amp; augentur
+            <lb ed="#D" n="25"/>habitus acquisiti, &amp; sic saltem experientia
+            percipe<lb ed="#D" n="26" break="no"/>remus istam admirabilem intensionem habituum.
+            <lb ed="#D" n="27"/>Quibus omnibus si addas argumentum factum a
+            <lb ed="#D" n="28"/>principio de agente naturali, certe videbitur
+            con<lb ed="#D" n="29" break="no"/>clusio posita satis confirmata. Si enim calefactiuum
+            <lb ed="#D" n="30"/>vt octo superueniens calido vt quatuor non auget
+            <lb ed="#D" n="31"/>nisi per quatuor gradus, nescio, quis hoc
+            priuile<lb ed="#D" n="32" break="no"/>gium dedit actui vt octo, vt augeat habitum vt
+            qua<lb ed="#D" n="33" break="no"/>tuor per octo gradus.
+            <anchor n="15"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e764"><lb ed="#D" n="41" type="fixed=390"/><milestone ed="#D" unit="p" rend="indent"/> Sed restat modo soluere argumentum factum
+            <lb ed="#D" n="42"/>a principio contra conclusionem. Quia videtur,
+            <lb ed="#D" n="43"/>quod ex illa conclusione non seruatur proportio
+            <lb ed="#D" n="44"/>praemij ad meritum, nec meritorum inter se ad
+            <lb ed="#D" n="45"/>praemia. Pro cuius solutione praesuppono duo.
+            Pri<lb ed="#D" n="46" break="no"/>mum est, quod gratia distinguitur a charitate. Hoc
+            <lb ed="#D" n="47"/>suppositum in praesentia non probo, quia mihi satis
+            <lb ed="#D" n="48"/>est respondere ad argumentum secundum
+            princi<lb ed="#D" n="49" break="no"/>pia D. Thomae. Et qui hoc suppositum negant,
+            ha<lb ed="#D" n="50" break="no"/>bent quaerere aliam solutionem. Secundum quod
+            <lb ed="#D" n="51"/>suppono est, quod gratia non oportet, quod sit
+            ae<lb ed="#D" n="52" break="no"/>qualis charitati. Hoc tamen ostendam neceffario
+            <lb ed="#D" n="53"/>esse dicendum. Et videtur probari in Christo, in
+            <lb ed="#D" n="54"/>quo secundum communiorem opinionem fuit
+            in<lb ed="#D" n="55" break="no"/>finita gratia, &amp; tamen non fuit infinita charitas.
+            <lb ed="#D" n="56"/>Quod probatur. Quia eadem ratione fuissent
+            om<lb ed="#D" n="57" break="no"/>nes aliae virtutes infinitae, &amp; sic esset actus eius
+            infi<lb ed="#D" n="58" break="no"/>nite meritorius, vt infinita tristitia: &amp; ex
+            conse<lb ed="#D" n="59" break="no"/>quenti non posset naturaliter viuere, quia ex
+            infi<lb ed="#D" n="60" break="no"/>nita tristitia in voluntate sequitur naturaliter
+            tan<lb ed="#D" n="61" break="no"/>tus motus in appetitu sensitiuo, quod non posset
+            <lb ed="#D" n="62"/>naturaliter cum illo viuere.
+            <anchor n="16"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e817"><lb ed="#D" n="108" type="fixed=390"/><milestone ed="#D" unit="p" rend="indent"/> His positis ad argumentum respondeo per
+            <lb ed="#D" n="109"/>quatuor dicta. Primum, Quilibet actus meritorius
+            <lb ed="#D" n="110"/>auget gratiam secundum totam suam latitudinem,
+            <lb ed="#D" n="111"/>&amp; non solum secundum excessum supra habitum.
+            <lb ed="#D" n="112"/>Patet hoc clare, quia pro tali actu debetur gloria
+            <lb ed="#D" n="113"/>secundum totam latitudinem actus. &amp; gloria
+            cor<lb ed="#D" n="114" break="no"/>respondet gratiae, vrm praesentia suppono, ergo
+            <lb ed="#D" n="115"/>augetur gratia secundum totam latitudinem actus
+            <lb ed="#D" n="116"/>&amp; gloriae, vt si est gratia vt quatuor &amp; actus
+            meri<lb ed="#D" n="117" break="no"/>torius vt octo, dico, quod gratia fiet duodecim
+            gra<lb ed="#D" n="118" break="no"/>duum. Confirmatur. Quia ille est gratior vt octo
+            <lb ed="#D" n="119"/>quam prius erat, ergo gratia est aucta vt octo.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e846"><lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Secundum dictum. Charitas non augetur per
+            <lb ed="#D" n="121"/>toram latitudinem actus, sed solum secundum
+            ex<lb ed="#D" n="122" break="no"/>cessum actus supra habitum. Hoc est probatum
+            <lb ed="#D" n="123"/>omnibus argumentis supra positis.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e857"><lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Tertium dictum. Charitas nunquam est
+            aequa<lb ed="#D" n="125" break="no"/>lis gratiae saltem in adulto. Hoc patet ex dictis.
+            <lb ed="#D" n="126"/>Quia actus auget gratiam secundum totam suam
+            <lb ed="#D" n="127"/>latitudinem, &amp; charitatem solum secundum
+            exces<lb ed="#D" n="128" break="no"/>sum, ergo gratia est maior quam charitas.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e870"><lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Quartum dictum. Gloria respondet gratiae &amp;
+            <lb ed="#D" n="130"/>non charitati. Patet. Quia per gratiam sumus grati
+            <lb ed="#D" n="131"/>&amp; digni gloria, charitas autem data est ad
+            diligen<lb ed="#D" n="132" break="no"/>dum sicut fides ad credendum. Item patet hoc de
+            <lb ed="#D" n="133"/>actu ex tribus dictis iam positis. Ex his dictis patet
+            <lb ed="#D" n="134"/>solutio ad argumentum. Respondente enim gloria
+            <lb ed="#D" n="135"/>gratiae seruatur proportio meritorum ad praemia, &amp;
+            <lb ed="#D" n="136"/>etiamsi charitas non augeatur secundum totam
+            la<lb ed="#D" n="137" break="no"/>titudinem, prout declaratum est. Neque ex isto
+            aug<lb ed="#D" n="138" break="no"/>me nto gratiae sequuntur inconuenientia, quae
+            su<lb ed="#D" n="139" break="no"/>pra inferebemus. Gratia enim non facit ad
+            intensio<lb ed="#D" n="140" break="no"/>nem actus, sed solum charitas: &amp; sic licet augeatur
+            <pb ed="#D" n="391"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>gratia in duplo, non sequitur, quod actus seques sit
+            <lb ed="#D" n="2"/>duplo maior quam prius. Quia charitas non fuit
+            <lb ed="#D" n="3"/>aucta in daplo. En certe quidquid secundum alias
+            <lb ed="#D" n="4"/>opiniones sic dicendum, videtur necessarium
+            res<lb ed="#D" n="5" break="no"/>pondere secundum opinionem D. Thomae, &amp;
+            Du<lb ed="#D" n="6" break="no"/>randi, &amp; Scoti, &amp; Richardi, &amp; omnium aliorum,
+            <lb ed="#D" n="7"/>qui tenent, quod habitus non augetur nisi per actus
+            <lb ed="#D" n="8"/>intensiores. Si enim ita est, &amp; actus auget habitum
+            <lb ed="#D" n="9"/>secundum totam suam latitudinem, necessarium est
+            <lb ed="#D" n="10"/>concedere corolarium illatum, quod habitus
+            nun<lb ed="#D" n="11" break="no"/>quam augetur, quin augeatur, plusquam in duplo,
+            <lb ed="#D" n="12"/>quam prius etar, vt patet intelligenti: &amp; sic in Adam
+            <lb ed="#D" n="13"/>vel alio ex Patribus antiquis, qui ferme ad mille
+            <lb ed="#D" n="14"/>annos vixerunt, in vltimis annis vitae suae nunquam
+            <lb ed="#D" n="15"/>potuerunt augere habitum, quin augeretur
+            plus<lb ed="#D" n="16" break="no"/>quam esset tota intensio habitus praecedentis, quod
+            <lb ed="#D" n="17"/>est absurdissimum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e940"><lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Sed quia hoc dubium est commune in omni
+            <lb ed="#D" n="19"/>opinione, &amp; argumentum videtur procedere
+            con<lb ed="#D" n="20" break="no"/>tra omnes: ideo ad hoc argumentum de
+            proportio<lb ed="#D" n="21" break="no"/>ne meritorum ad praemium tenendo quod gratia &amp;
+            <lb ed="#D" n="22"/>charitas sunt idem <anchor n="17"/>oportet
+            respon<lb ed="#D" n="23" break="no"/>dere, quod charitas per actum meritorium augetur
+            <lb ed="#D" n="24"/>in esse gratiae secundum totam latitudinem actus,
+            <lb ed="#D" n="25"/>in esse autem charitatis solum excessum: &amp; sic etiam
+            <lb ed="#D" n="26"/>seruatur proportio meritorum ad praemium. Et
+            vi<lb ed="#D" n="27" break="no"/>depur, quod etiam secundum communem
+            opinio<lb ed="#D" n="28" break="no"/>nem oportet concedere, gratiam esse maiorem in
+            <lb ed="#D" n="29"/>esse gratiae quam in esse charitatis, vt patet in
+            Chri<lb ed="#D" n="30" break="no"/>sto, in quo fuit infinita ipsa gratia, charitas autem
+            <lb ed="#D" n="31"/>in esse charitatis finita, vt supra probatum est: &amp;
+            <lb ed="#D" n="32"/>hoc modo conclusio posita posset defendi in omni
+            <lb ed="#D" n="33"/>opinione.
+            <anchor n="18"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e982"><lb ed="#D" n="35" type="fixed=391"/>Secundo oportet examinare id, in quo
+            diffe<lb ed="#D" n="36" break="no"/>runt secunda &amp; tertia opinio a prima. Differunt autem
+            <lb ed="#D" n="37"/>in hoc, quod prima putat, charitatem augeri etiam
+            <lb ed="#D" n="38"/>per actus remissiores: secunda &amp; tertia defendunt,
+            <lb ed="#D" n="39"/>quod non augetur charitas nisi per actus
+            intensio<lb ed="#D" n="40" break="no"/>res. Arguitur ergo pro secunda &amp; tertia opinione
+            <lb ed="#D" n="41"/>contra primam. Primo argumento Durandi. Non
+            <lb ed="#D" n="42"/>est dignus nouo beneficio &amp; gratia, qui abutitur
+            <lb ed="#D" n="43"/>vel negligenter vtitur iam receptis beneficijs, sed
+            <lb ed="#D" n="44"/>qui habens charitatem intensam tepide &amp; remi sse
+            <lb ed="#D" n="45"/>operatur, negligenter se habet, &amp; abutitur
+            chari<lb ed="#D" n="46" break="no"/>tate, ergo non est dignus, vt augeatur in gratia. Et
+            <lb ed="#D" n="47"/>licet hoc argumentum videatur prima facie
+            infir<lb ed="#D" n="48" break="no"/>mum &amp; leue, tamen si quis consideret, quod in hac
+            <lb ed="#D" n="49"/>materia non possunt fieri argumenta euidentia
+            <lb ed="#D" n="50"/>multo minus quam in materijs alijs moralibus, non
+            <lb ed="#D" n="51"/>contemnet argumentum. <anchor n="19"/>Si enim licet arguere ab humanis ad diuina,
+            <lb ed="#D" n="53"/>profecto hoc est morale &amp; familiare in vita
+            politi<lb ed="#D" n="54" break="no"/>ca, vt qui m obsequendo &amp; promerendo apud
+            do<lb ed="#D" n="55" break="no"/>minum &amp; principem fit negligentior &amp; remissior,
+            <lb ed="#D" n="56"/>non crescat in gratia &amp; amicitia apud dominum,
+            <lb ed="#D" n="57"/>sed bene agitur cum illo, si perseueret in eadem
+            <lb ed="#D" n="58"/>gratia, in qua prius erat, etiamsi alias non offendat.
+            <lb ed="#D" n="59"/>Si enim inuisibilia Dei per ea, quae facta sunt,
+            intel<lb ed="#D" n="60" break="no"/>lecta conspiciuntur, non male arguimus, &amp;
+            timen<lb ed="#D" n="61" break="no"/>dum est, ne in nobis contingat apud Deum
+            remis<lb ed="#D" n="62" break="no"/>se &amp; negligenter operando.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1045">Secundo arguitur
+            ar<lb ed="#D" n="63" break="no"/>gumento D. Thomae. Habitus acquisitus non
+            au<lb ed="#D" n="64" break="no"/>getur per actus remissiores, ergo neque habitus
+            in<lb ed="#D" n="65" break="no"/>fusus. Et quia hoc est vnum ex praecipuis
+            argumen<lb ed="#D" n="66" break="no"/>tis, volo examinare, quantum valeat. Et primo
+            <lb ed="#D" n="67"/>probatur consequentia. Quia licet habitus infusus
+            <lb ed="#D" n="68"/>non augeatur effectiue ab actibus, tamen vero
+            si<lb ed="#D" n="69" break="no"/>mile est, quod communiter augetur a Deo, ac si
+            <lb ed="#D" n="70"/>augeretur effectiue a nobis sicut habitus
+            acquisi<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>tus. <anchor n="20"/>ahas si non oporteret seruare
+            propor<lb ed="#D" n="73" break="no"/>tionem ad naturalia, quid possemus fingere de
+            re<lb ed="#D" n="74" break="no"/>bus spirit ualibos, vtpote nobis ignotis? Confirm
+            a<lb ed="#D" n="75" break="no"/>tur. Quia si charitas augeretur effectiue per actus
+            <lb ed="#D" n="76"/>meritoros, non aliter diceremus augeri nisi sicut
+            <lb ed="#D" n="77"/>habitus acquisitus.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1081">Confirmatur iterum. Quia
+            se<lb ed="#D" n="78" break="no"/>cundum aduersarios per cosdem actus per quos
+            <lb ed="#D" n="79"/>meritorie augetur habitus infusus, augetur
+            effecti<lb ed="#D" n="80" break="no"/>ue habitus acquisitus, ergo videtur, quod si per
+            a<lb ed="#D" n="81" break="no"/>ctus remissos non augetur habitus acquisitus, ergo
+            <lb ed="#D" n="82"/>nec etiam infusus. Antecedens autem, quia
+            nega<lb ed="#D" n="83" break="no"/>eur non solum ab aduersarijs nostrae opinionis, sed
+            <lb ed="#D" n="84"/>etiam a Durando qui est in eadem sententia
+            nobis<lb ed="#D" n="85" break="no"/>cum, primo probatur. Quia similes actus similes
+            <lb ed="#D" n="86"/>habitus causant, vt ait Aristotel. 2. Ethicorum ergo
+            <lb ed="#D" n="87"/>videtur, quod actus remissi non possunt facere
+            ha<lb ed="#D" n="88" break="no"/>bitum intensum, qui non est sibi similis (quanquam
+            <lb ed="#D" n="89"/>scio, non in hoc proposito loquutum in eo loco.)
+            <lb ed="#D" n="90"/>Item omne agens intendit assimilare sibi passum,
+            er<lb ed="#D" n="91" break="no"/>go actus remissi non augent habitum, quia hoc non
+            <lb ed="#D" n="92"/>est facere simile, sed dissimile.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1116">Item passum in
+            prin<lb ed="#D" n="93" break="no"/>cipio est dissimile agenti, &amp; in fine simile secundo
+            <lb ed="#D" n="94"/>de anima, textu. 54. ergo actus remissus non auget
+            <lb ed="#D" n="95"/>habitum intensum, alias in fine actionis habitus non
+            <lb ed="#D" n="96"/>esset similis actui, sed dissimilis.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1127">Item calidum vt
+            <lb ed="#D" n="97"/>quatuor non aget in calidum vt quinque, ergo
+            ne<lb ed="#D" n="98" break="no"/>que actus vt quatuor aget in habitum vt quinque.
+            <lb ed="#D" n="99"/>Vel ostendatur hoc priuilegium in actibus, quod
+            <lb ed="#D" n="100"/>non sit in alijs agentibus naturalibus.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1138">Item actus
+            re<lb ed="#D" n="101" break="no"/>missus nihil agit in continuatione, ergo neque in
+            <lb ed="#D" n="102"/>principio. Consequentia patet. Quia non est
+            maio<lb ed="#D" n="103" break="no"/>ris actiuitatis, neque est maior resistentia.
+            Antece<lb ed="#D" n="104" break="no"/>dens probatur. Quia agens naturale, quod agit sine
+            <lb ed="#D" n="105"/>resistentia, nihil agit in continuatione, sicut patet
+            <lb ed="#D" n="106"/>de Sole respectu coeli: sed actus nullam habet
+            resi<lb ed="#D" n="107" break="no"/>stentiam ad producendum vel ad augendum
+            habi<lb ed="#D" n="108" break="no"/>tum, ergo nihil agit in continuatione.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1158">Confirma<lb ed="#D" n="109" break="no"/>tur. Quia si actus ageret in continuatione, male
+            vi<lb ed="#D" n="110" break="no"/>taretut argumentum commune de infinita
+            inten<lb ed="#D" n="111" break="no"/>sione. Si enim in quolibet instanti habitus augetur
+            <lb ed="#D" n="112"/>per certum gradum, sequitur infinita intensio in
+            <lb ed="#D" n="113"/>quantocumque paruo tempore.
+            <anchor n="21"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1175"><lb ed="#D" n="117" type="fixed=391"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur iterum per argumentum
+            commu<lb ed="#D" n="118" break="no"/>ne, quod etiam non facile vitabitur, quin sequatur
+            <lb ed="#D" n="119"/>infinita intensio. Si enim actus vt quatuor augeat
+            <lb ed="#D" n="120"/>habitum vt quatuor: &amp; fiat vt quinque, iterum
+            ha<lb ed="#D" n="121" break="no"/>bitus iam vt quinque producat actum vt quinque,
+            <lb ed="#D" n="122"/>a quo rursus habitus augetur &amp; fit vt sex, &amp; ita
+            con<lb ed="#D" n="123" break="no"/>sequenter procedendo: &amp; sic pro eodem instanti fit
+            <lb ed="#D" n="124"/>infinita intensio habitus &amp; actus. Secundum autem
+            <lb ed="#D" n="125"/>communem opinionem videtur facile expediri hoc
+            <lb ed="#D" n="126"/>argumentum. Siue enim in continuatione siue in
+            <lb ed="#D" n="127"/>elicione actus quandocumque veniatur ad hoc, vt
+            <lb ed="#D" n="128"/>actus sit aequalis vel minor habitu, cessat omnis
+            a<lb ed="#D" n="129" break="no"/>ctio, &amp; sic si actus sit vt quin quae &amp; habitus vt
+            qua<lb ed="#D" n="130" break="no"/>tuor, in primo instanti habitus fiet vt quinque, &amp;
+            <lb ed="#D" n="131"/>neque per reactionem neque per continuationem
+            <lb ed="#D" n="132"/>fiet maior intensio, quia iam agens &amp; passum sunt
+            <lb ed="#D" n="133"/>similia, &amp; simile non agit in simile, neque minus in
+            <lb ed="#D" n="134"/>maius.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1217">Item ex contraria opinione sequitur, quod
+            <lb ed="#D" n="135"/>assensus conclusionis erit intensior assensu
+            praemis<lb ed="#D" n="136" break="no"/>sarum, consequens est contra Aristotel. lib. 1. Post.
+            <lb ed="#D" n="137"/>&amp; contra totam Dialecticam. Probatur
+            consequen<lb ed="#D" n="138" break="no"/>tia. Sit enim ita, quod assensus praemissarum sit vt
+            <lb ed="#D" n="139"/>quinque, &amp; conclusionis vt quatuor, &amp; per
+            conse<lb ed="#D" n="140" break="no"/>quens habitus scientificus etiam vt quatuor, &amp;
+            <pb ed="#D" n="392"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>volo, quod habens talem habitum eliciat frequenter
+            <lb ed="#D" n="2"/>assensum conclusionis non cogitando actualiter de
+            <lb ed="#D" n="3"/>praemissis, quia sine dubio est probabile, tunc
+            secun<lb ed="#D" n="4" break="no"/>dum opinionem contrariam augebitur habitus
+            <lb ed="#D" n="5"/>scientificus, &amp; poterit fierit vt quinque &amp; vt sex, &amp;
+            <lb ed="#D" n="6"/>per consequens etiam assensus conclusionis erit vt
+            <lb ed="#D" n="7"/>sex, &amp; sic intensior erit quam assensus praemissarum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1252"><lb ed="#D" n="8"/>Confirmatur. Quia sequitur, quod talis assensus
+            e<lb ed="#D" n="9" break="no"/>rit euidentior assensu prae missarum. Quia quilibet
+            <lb ed="#D" n="10"/>gradus est euidens, ergo si assensus conclusionis est
+            <lb ed="#D" n="11"/>intensior vt sex, ergo euidens vt sex,
+            Confirma<lb ed="#D" n="12" break="no"/>tur secundo. Volo enim, quod post primam
+            de<lb ed="#D" n="13" break="no"/>monstrationem, in qua assensus conclusionis sit vt
+            <lb ed="#D" n="14"/>quatuor, adducantur nouae demonstrationes
+            ae<lb ed="#D" n="15" break="no"/>quales cum prma euidentia &amp; intensione, tunc per
+            <lb ed="#D" n="16"/>aduersarios augebitur habitus scientificus, &amp; sic
+            i<lb ed="#D" n="17" break="no"/>terum assensus scientificus poterit peruenire ad
+            in<lb ed="#D" n="18" break="no"/>tensionem &amp; euidentiam supra quemlibet
+            assen<lb ed="#D" n="19" break="no"/>sum praemissarum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1279"><lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Sed quia praecipuum fundamentum huius
+            o<lb ed="#D" n="21" break="no"/>pinionis est, quod in natural bus agens remissum
+            <lb ed="#D" n="22"/>non auget effectum intensiorem, vel quod agens
+            <lb ed="#D" n="23"/>remissum superueniens agenti intensiori non facit
+            <lb ed="#D" n="24"/>effectum intensiorem, quod non solum aduersae
+            o<lb ed="#D" n="25" break="no"/>piniones, sed etiam Durandus, qui nobiscum
+            sen<lb ed="#D" n="26" break="no"/>tit, negat: ideo arguitur contra hoc
+            fundamen<lb ed="#D" n="27" break="no"/>tum, &amp; probo, quod agens remissum augeat
+            effe<lb ed="#D" n="28" break="no"/>ctum intensiorem. Et arguitur argumento
+            Duran<lb ed="#D" n="29" break="no"/>di &amp; Gabrielis. Nam experientia docet, quod tres
+            <lb ed="#D" n="30"/>&amp; quatuor lucernae superuenientes primae
+            lucernae<lb ed="#D" n="31" break="no"/>intensiori vel ae quali, intensius illuminant, quam
+            <lb ed="#D" n="32"/>sola prima, ergo agens remissum vel aequale auget
+            <lb ed="#D" n="33"/>effectum intensiorem. Item probatur de ignibus.
+            <lb ed="#D" n="34"/>Maiorem enim calorem producunt multi ignes vel
+            <lb ed="#D" n="35"/>ae quales, vel etiam maiores &amp; minores quam solus
+            <lb ed="#D" n="36"/>vnus, ergo ruit fundamentum de agenti naturali.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1318"><lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum dico primo quod nunquam
+            <lb ed="#D" n="38"/>duo agenma producunt maius lumen, vel calorem
+            <lb ed="#D" n="39"/>in primo puncto (vt ita dicam) suae sphaerae, scilicet,
+            <lb ed="#D" n="40"/>actiuitatis, quam produceret vnum illorum, quod
+            <lb ed="#D" n="41"/>maximum est. Secundo dico, quod nunquam
+            lu<lb ed="#D" n="42" break="no"/>men productum est maius quam sit lumen in
+            ma<lb ed="#D" n="43" break="no"/>ximo luminoso, vt si sit vnum luminosum vt
+            o<lb ed="#D" n="44" break="no"/>cto, &amp; multa alia vr octo vel minora,
+            nun<lb ed="#D" n="45" break="no"/>quam lumen productum erit supra octo. Et
+            proba<lb ed="#D" n="46" break="no"/>tur vtrumque dictum &amp; fundamentum principale.
+            <lb ed="#D" n="47"/>Certum est enim, quo! si Sol diuideretur in duas
+            <lb ed="#D" n="48"/>medietates, vt fierent duo luminosa, nulla alia
+            muta<lb ed="#D" n="49" break="no"/>tione facta non producerent intensius lumen quam
+            <lb ed="#D" n="50"/>nunc producunt: sed vna medietas produceret
+            in<lb ed="#D" n="51" break="no"/>tensum lumen, sicut Sol produceret, ergo duae
+            me<lb ed="#D" n="52" break="no"/>dietates non producerent maius lumen quam vna
+            <lb ed="#D" n="53"/>medietas. Minor probatur. Quia Sol est vniformis
+            <lb ed="#D" n="54"/>secundum lumen, &amp; tam intensum lumen est in
+            me<lb ed="#D" n="55" break="no"/>dietate Solis sicut in toto Sole, ergo tam intensum
+            <lb ed="#D" n="56"/>lumen producit medietas Solis, sicut totus Sol. Et
+            <lb ed="#D" n="57"/>idem est iudicium de igne &amp; quolibet alio agente
+            <lb ed="#D" n="58"/>naturali. Si enim ignis sit omniformiter calidus,
+            <lb ed="#D" n="59"/>tantum calorem intensiue produceret medietas
+            ig<lb ed="#D" n="60" break="no"/>nis sicut totus ignis: &amp; duae medietates separatae
+            <lb ed="#D" n="61"/>non producerent plusquam totum, ergo duae
+            me<lb ed="#D" n="62" break="no"/>dietates non producerent intensiorem calorem
+            <lb ed="#D" n="63"/>quam vna medietas, &amp; sic plura agentia naturalia
+            <lb ed="#D" n="64"/>non producerent intensiorem effectum quam
+            v<lb ed="#D" n="65" break="no"/>num illorum; nec agentia aequalia se adiuuant ad
+            <lb ed="#D" n="66"/>producendum intensiorem effectum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1386">Confirma<lb ed="#D" n="67" break="no"/>tur. Quia si sint decem luminosa vt quatuor, &amp; ex
+            <lb ed="#D" n="68"/>illis fiat vnum, totum erit vt quatuor &amp; non plus
+            <lb ed="#D" n="69"/>Sicut si ex multis albis vt quatuor fiat vnum album,
+            <lb ed="#D" n="70"/>erit solum vt quatuor, sed quodlibet luminosum vt
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="71"/>quatuor, poterit producere lumen vt quatuor,
+            er<lb ed="#D" n="72" break="no"/>go luminosum compositum ex illis non producit
+            <lb ed="#D" n="73"/>intensius lumen quam singula luminosa vt quatuor:
+            <lb ed="#D" n="74"/>sed non agunt intensius luminosa separata quam in
+            <lb ed="#D" n="75"/>vnum composita, ergo non intensius agunt decem
+            lu<lb ed="#D" n="76" break="no"/>minosa vt quatuor quam vnum illorum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1413">Confirmatur.
+            <lb ed="#D" n="77"/>Quia mirabile esset, quod aggregatum ex omnibus
+            <lb ed="#D" n="78"/>luminosis non sit nisi vt quatuor, &amp; producat
+            lu<lb ed="#D" n="79" break="no"/>men intensius quam quatuor, cum nullum agens
+            <lb ed="#D" n="80"/>agat supra suam intensionem.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1424">Item alias sequeretur
+            <lb ed="#D" n="81"/>maius maximo. Si enim agens aequale vel minus
+            <lb ed="#D" n="82"/>iuuct ad augendam intensionem, ergo si maxime
+            <lb ed="#D" n="83"/>calidum aut luminosum sit decem, &amp; apponatur ei
+            <lb ed="#D" n="84"/>luminosum vt decem vel vt quinque, lumen
+            prodi<lb ed="#D" n="85" break="no"/>ctum esset vt vndecim vel duodecim, &amp; sic maius
+            <lb ed="#D" n="86"/>maximo.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1440"><lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum ergo de experientia dico
+            pri<lb ed="#D" n="88" break="no"/>mo, quod magnitudo seu multitudo materiae etiam
+            <lb ed="#D" n="89"/>in cadem intensione facit ad extensionem
+            actiui<lb ed="#D" n="90" break="no"/>tatis, ita vt si pedale calefactiuum intensionis vt
+            <lb ed="#D" n="91"/>quatuor potest calefacere per viginti passus, ca
+            lefa<lb ed="#D" n="92" break="no"/>ctiuum vt decem pedale eiusdem intensionis vt quatuor
+            <lb ed="#D" n="93"/>calefacit per quinquaginta passus. Secundo omne
+            <lb ed="#D" n="94"/>agens fortius agit in propinquum quam in remotum.
+            <lb ed="#D" n="95"/>Tertio agens agit vniformiter difformiter per spatium
+            <lb ed="#D" n="96"/>vel sphaeram actiuitatis, ita vt si agens sit vt octo
+            illu<lb ed="#D" n="97" break="no"/>minans spatium multorum passuum, ita vt in quinto
+            <lb ed="#D" n="98"/>passu esset lumen vt sex, &amp; in decem vt quatuor, &amp;
+            <lb ed="#D" n="99"/>in quindecim vt duo, &amp; sic consequenter vsque ad
+            <lb ed="#D" n="100"/>non gradum, ergo si addantur alia quatuor similia
+            <lb ed="#D" n="101"/>luminosa in intensione &amp; quantitate, iam erit
+            spa<lb ed="#D" n="102" break="no"/>tium illuminatum maius, ita vt vbi prius erat
+            lu<lb ed="#D" n="103" break="no"/>men ve sex, fiatvt septem, &amp; vbi erat vt quatuor, fiat vt
+            <lb ed="#D" n="104"/>quinque. Et idem erit si luminosum vt octo
+            adda<lb ed="#D" n="105" break="no"/>tur luminoso vt quatuor, augebitur sphaera
+            actiui<lb ed="#D" n="106" break="no"/>tatis, &amp; per consequens intensio extendetur ad
+            vl<lb ed="#D" n="107" break="no"/>terius spatium.
+            <anchor n="22"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1490"><lb ed="#D" n="111" type="fixed=392"/><milestone ed="#D" unit="p" rend="indent"/> Secundo sequitur, quod nunquam erit maius
+            <lb ed="#D" n="112"/>lumen in quocunque puncto, quam sit in maximo
+            <lb ed="#D" n="113"/>luminoso, quod si erat vt octo nunquam in medio
+            <lb ed="#D" n="114"/>erit maius lumen quam vt octo, quotcumque sint
+            <lb ed="#D" n="115"/>agentia. Confirmatur. Quia vt crescit lumen aut
+            <lb ed="#D" n="116"/>calor, si luminosum idem aut calidum fiat maius in
+            <lb ed="#D" n="117"/>quantitate, sic si multiplicentur luminosa, vt notum
+            <lb ed="#D" n="118"/>est. Sed si luminosum pedale aut ignis pedalis
+            in<lb ed="#D" n="119" break="no"/>tensionis vt octo fiat tripidale manente in eadem
+            <lb ed="#D" n="120"/>intensione, nullus dicet, quod producat lumen aut
+            <lb ed="#D" n="121"/>calorem vltra octo Neque vnquam experientia
+            a<lb ed="#D" n="122" break="no"/>liter docuit multiplicatis agentibus augeri effectum
+            <lb ed="#D" n="123"/>aliter quam dictum est. Imo ex hoc argumento
+            ar<lb ed="#D" n="124" break="no"/>guitur contra opinionem contrariam. Nam
+            quan<lb ed="#D" n="125" break="no"/>tumcunque multiplicentur agentia, ita vt
+            quodli<lb ed="#D" n="126" break="no"/>bet sit vt quatuor siue simul siue successiue,
+            nun<lb ed="#D" n="127" break="no"/>quam producunt effectum supra quatuor, ergo
+            <lb ed="#D" n="128"/>quantumcumque multiplicentur actus vt quatuor,
+            <lb ed="#D" n="129"/>punquam producent habitum supra quatuor. Et ita
+            <lb ed="#D" n="130"/>patet, quid dicendum sit ad primum argumentum
+            <lb ed="#D" n="131"/>contra fundamentum conclusionis.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1538"><lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguitur aliter secundo contra
+            fundamen<lb ed="#D" n="133" break="no"/>tum de habitu acquisito, &amp; probo, quod quilibet
+            a<lb ed="#D" n="134" break="no"/>ctus quantumuis remissus augeat habitum
+            acquisi<lb ed="#D" n="135" break="no"/>tum: quia alias sequeretur, quod nunquam
+            augere<lb ed="#D" n="136" break="no"/>tur habitus, nisi augeretur conatus potentiae. Patet.
+            <lb ed="#D" n="137"/>Quia si secundus actus non est maior primo, nihil
+            <lb ed="#D" n="138"/>facit secundum opinionem: sed vt sit maior actus,
+            <lb ed="#D" n="139"/>videtur, quod sequitur maiorem conatum
+            poten<lb ed="#D" n="140" break="no"/>tiae: ergo infertur illatum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1560"><pb ed="#D" n="393"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dico primo negando consequentiam.
+            <lb ed="#D" n="2"/>Quia cum aequali conatu posito habitu producitur
+            <lb ed="#D" n="3"/>maior actus: &amp; est communis opinio. Sed
+            Duran<lb ed="#D" n="4" break="no"/>dus hoc negat. Quia tenet, quod habitus non facit
+            <lb ed="#D" n="5"/>de per se maiorem intensionem. Sed non est
+            proba<lb ed="#D" n="6" break="no"/>bilis e ius sententia.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1581"><lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Experientia patet, quod ex
+            fre<lb ed="#D" n="8" break="no"/>quent atione actuum semper augetur habitus: sed
+            <lb ed="#D" n="9"/>non Videtur, quod actus semper sequentes sint
+            in<lb ed="#D" n="10" break="no"/>tensio res praecedentibus, ergo non requiritur ad
+            <lb ed="#D" n="11"/>augmentum habitus.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1594"><lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Dico primo. Imo experientia docet, quod si
+            <lb ed="#D" n="13"/>quis remisse &amp; tepide operetur, non inuenit se
+            <lb ed="#D" n="14"/>promptiorem: quod tamen esset si habitus
+            augere<lb ed="#D" n="15" break="no"/>tur. Secundo dico, quod regulariter vbi est maior
+            <lb ed="#D" n="16"/>inclinatio, est maior conatus: &amp; quia habitus
+            au<lb ed="#D" n="17" break="no"/>get inclinationem, consequenter qui operatur ex
+            <lb ed="#D" n="18"/>habitu, operatur ex maiori conatu: &amp; ideo
+            regu<lb ed="#D" n="19" break="no"/>lariter actus sequentes sunt intensiores. Et sic
+            vi<lb ed="#D" n="20" break="no"/>detur manere secundum argumentum principale
+            <lb ed="#D" n="21"/>in suo vigore.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1618"><lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Tertio principaliter arguitur pro nostra
+            opi<lb ed="#D" n="23" break="no"/>nione. Quia vt late probatum est, actus intensior
+            <lb ed="#D" n="24"/>auget habitum solum secundum excessum: ergo
+            a<lb ed="#D" n="25" break="no"/>ctus aequalis, vel minor, nihil auget, Patet
+            conse<lb ed="#D" n="26" break="no"/>quentia Quia si actus vt sex auget habitum vt
+            qua<lb ed="#D" n="27" break="no"/>tuor per duos gradus, ergo actus vt tria videtur,
+            <lb ed="#D" n="28"/>quod nihil augeat. Si enim actus auget habitum
+            so<lb ed="#D" n="29" break="no"/>lum secundum excessum: ergo si non excedit,
+            vide<lb ed="#D" n="30" break="no"/>tur, quod non augeat. Confirmatur. Quia in
+            natu<lb ed="#D" n="31" break="no"/>ralibus, vt dictum est, remissius agens non auget
+            ef<lb ed="#D" n="32" break="no"/>fectum intensiorem.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1644"><lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Experientia docet, quod qui
+            <lb ed="#D" n="34"/>remisse &amp; tepide operatur, facile amittit habitum,
+            <lb ed="#D" n="35"/>quod non esset, si talis habitus augeretur. Esset
+            e<lb ed="#D" n="36" break="no"/>nim difficilius &amp; firmius, quod non ita contingit:
+            <lb ed="#D" n="37"/>imo qui consueuit tepide operari, facile desinit
+            o<lb ed="#D" n="38" break="no"/>perari. Plurima argumenta possent fieri de hac
+            opi<lb ed="#D" n="39" break="no"/>nione, licet dicta sint potiora.
+            <anchor n="23"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1664"><lb ed="#D" n="41" type="fixed=393"/>Sed pro maiori declaratione materiae arguitur
+            <lb ed="#D" n="42"/>pro prima opinione contra secundam &amp; tertiam,
+            <lb ed="#D" n="43"/>&amp; probo, quod habitus augetur per quemlibet
+            a<lb ed="#D" n="44" break="no"/>ctum. Et primo arguo argumento facto in
+            princi<lb ed="#D" n="45" break="no"/>pio conclusionis. Quia talis actus etiam remissus
+            <lb ed="#D" n="46"/>loquendo de habitu charitatis infuso est meritorius
+            <lb ed="#D" n="47"/>ergo respondet aliquis gradus gloriae, &amp; gloria
+            cor<lb ed="#D" n="48" break="no"/>respondet charitati, ergo ratione talis actus
+            auge<lb ed="#D" n="49" break="no"/>tur gratia &amp; charitas.
+            <anchor n="24"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1687"><lb ed="#D" n="51" type="fixed=393"/>Scotus vbi supra videtur dicere, quod pro actu
+            <lb ed="#D" n="52"/>remisso sicut habebit gradum gloriae, ita habebit
+            <lb ed="#D" n="53"/>gradum gratiae in fine vitae. Quidquid senserint
+            Pa<lb ed="#D" n="54" break="no"/>tres, quod probabilius est, respondeo per
+            propo<lb ed="#D" n="55" break="no"/>sitiones.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1700"><lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Prima propositio, Per quemlibet actum
+            chari<lb ed="#D" n="57" break="no"/>tatis quantumuis remissum meretur quis, &amp;
+            habe<lb ed="#D" n="58" break="no"/>bit maiorem gloriam.
+            <anchor n="25"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1711"><lb ed="#D" n="67" type="fixed=393"/><milestone ed="#D" unit="p" rend="indent"/> Haec propositio videtun esse D. Tho. 1. a quaest.
+            <lb ed="#D" n="68"/>52. art. 3. &amp; 2. 2. quaest. 24. att. o. licet fortassis super
+            <lb ed="#D" n="69"/>sententias aliter senserit. Eadem propositio est
+            aper<lb ed="#D" n="70" break="no"/>te Scoti vbi supra, &amp; primo probatur. Quia videtur
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="71"/>repugnare, quod sit meritorius de condigno, &amp; non
+            <lb ed="#D" n="72"/>detur pro eo praemium.
+            <anchor n="26"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1731"><lb ed="#D" n="76" type="fixed=393"/><milestone ed="#D" unit="p" rend="indent"/> Item perfecti viri videntur esse multo
+            iniquio<lb ed="#D" n="77" break="no"/>ris conditionis si habentes habitus intensissimos
+            for<lb ed="#D" n="78" break="no"/>te aliquando elicientes actus minoris intensionis
+            <lb ed="#D" n="79"/>omnino frustrarentur praemio, qui tamen actus
+            a<lb ed="#D" n="80" break="no"/>pud imperfectos essent valde meritorij. Item
+            vide<lb ed="#D" n="81" break="no"/>tur facere, quod Dominus dicit Marth. 10.
+            Qui<lb ed="#D" n="82" break="no"/>cumque potum dederit calicem aquae frigidae
+            (et<lb ed="#D" n="83" break="no"/>iam non ita feruenti actu) non perdet mercedem
+            <lb ed="#D" n="84"/>suam
+            <anchor n="27"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1755"><lb ed="#D" n="91" type="fixed=393"/><milestone ed="#D" unit="p" rend="indent"/> Item videtur facere Matth. 19. Si vis ad vitam
+            <lb ed="#D" n="92"/>ingredi, serua mandata. Certum est, quod per actus
+            <lb ed="#D" n="93"/>remissos charitatis seruat quis mandata, ergo pro
+            <lb ed="#D" n="94"/>illis habebit vitam aeternam. Quis dubitan
+            <anchor n="28"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1768"><lb ed="#D" n="97" type="fixed=393"/><milestone ed="#D" unit="p" rend="indent"/> Item attritio quantumcunque remissa
+            dum<lb ed="#D" n="98" break="no"/>modo habeat alias circunstantias, est sufficiens
+            di<lb ed="#D" n="99" break="no"/>spositio ad gratiam &amp; gloriam.
+            <anchor n="29"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1779"><lb ed="#D" n="103" type="fixed=393"/><milestone ed="#D" unit="p" rend="indent"/> Item videtur absurdum &amp; acerbum, vt si quis
+            <lb ed="#D" n="104"/>heri habuisset actum vt decem, &amp; habuisset pro ilio
+            <lb ed="#D" n="105"/>magnum praemium, quia, scilicet, habebat habitum
+            <lb ed="#D" n="106"/>remissiorem, &amp; hodie quia creuit habitus, pro
+            simi<lb ed="#D" n="107" break="no"/>li actu nullam mercedem habeat.
+            <anchor n="30"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1796"><lb ed="#D" n="111" type="fixed=393"/><milestone ed="#D" unit="p" rend="indent"/> Irem pro actu intensiori, vt dictum est, augetur
+            <lb ed="#D" n="112"/>charitas solum penes excessum actus, tamen datur
+            <lb ed="#D" n="113"/>gloria proportionabiliter ad totam latitudinem actus,
+            <lb ed="#D" n="114"/>ergo pro actu remisso dabitur etiam
+            proportiona<lb ed="#D" n="115" break="no"/>biliter aliquis gradus gratiae. Et quidquid sit de
+            ar<lb ed="#D" n="116" break="no"/>gumentis &amp; opinionibus nouorum Theologorum,
+            <lb ed="#D" n="117"/>nullo modo dubito de hac propositione. Quia ex
+            fi<lb ed="#D" n="118" break="no"/>de &amp; sacris literis habemus aperte, quod pro bonis
+            <lb ed="#D" n="119"/>actibus saltem ex gratia procedentibus habemus
+            <lb ed="#D" n="120"/>gloriam in coelo.
+            <anchor n="31"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1822"><lb ed="#D" n="126" type="fixed=393"/><milestone ed="#D" unit="p" rend="indent"/> An autem per actus remissos augeatur habitus
+            <lb ed="#D" n="127"/>nec ne, totum pendet ex opinionibus, propter quas
+            <lb ed="#D" n="128"/>nullo modo debemus discedere a regula &amp;
+            synce<lb ed="#D" n="129" break="no"/>ritate scripturarum, quae aperte nobis praemium
+            <lb ed="#D" n="130"/>promittunt pro omnibus bonis operibus. Iuxta
+            il<lb ed="#D" n="131" break="no"/>lud. 2. Cor. 5. Vt recipiat vnusquisque, prout gessit
+            <lb ed="#D" n="132"/>in corpore siue bonum siue malum. Hoc certe
+            in<lb ed="#D" n="133" break="no"/>dignum videtur diuina bonitate, vt pro actu malo
+            <lb ed="#D" n="134"/>quantuncumque remisso recipiat quis poenam, &amp;
+            <lb ed="#D" n="135"/>pro actu bono remisso non habeat mercedem.
+            <anchor n="32"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1848"><pb ed="#D" n="394"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1" type="fixed=394"/><milestone ed="#D" unit="p" rend="indent"/> Secunda propositio. Quolibet tali actu augetur
+            <lb ed="#D" n="2"/>gratia.
+            <anchor n="33"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1861"><lb ed="#D" n="9" type="fixed=394"/><milestone ed="#D" unit="p" rend="indent"/> Haec patet ex prima. Quia si pro illo debetur ei
+            <lb ed="#D" n="10"/>maior gloria, ergo talis est dignus maiori gloria, &amp;
+            <lb ed="#D" n="11"/>per consequens est gratior. Nihil enim aliud
+            vide<lb ed="#D" n="12" break="no"/>tur esse gratius, quam dignius &amp; magis acceptum
+            <lb ed="#D" n="13"/>ad vitam aeternam, ergo qui prius erat gratus vt
+            de<lb ed="#D" n="14" break="no"/>cem, si pro actu vt duo debentur ei duo gradus
+            glo<lb ed="#D" n="15" break="no"/>riae, iam est gratus vt duodecim. Similiter ergo sicut
+            <lb ed="#D" n="16"/>supra diximus, quod per actum intensum augetur
+            <lb ed="#D" n="17"/>gratia secundum totam latitudinem actus, charitas
+            <lb ed="#D" n="18"/>autem secundum excessum solum: ita dicimus, quod
+            <lb ed="#D" n="19"/>per actum remissum augetur gratia tia, non autem
+            <lb ed="#D" n="20"/>charitas.
+            <anchor n="34"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1892"><lb ed="#D" n="23" type="fixed=394"/>Tertia propositio. Si per actum remissum non
+            <lb ed="#D" n="24"/>augetur charitas statim, voluntarium videtur
+            dice<lb ed="#D" n="25" break="no"/>re quod augetur in fine vitae. Nihil enim de hoc est
+            <lb ed="#D" n="26"/>nobis traditum.
+            <anchor n="35"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1904"><lb ed="#D" n="50" type="fixed=394"/><milestone ed="#D" unit="p" rend="indent"/> Secundo principaliter arguitur pro eadem
+            pri<lb ed="#D" n="51" break="no"/>ma opinione. Quia actus minus intensus potest esse
+            <lb ed="#D" n="52"/>magis meritorius, quam actus magis intensus: ergo
+            <lb ed="#D" n="53"/>si per actum intensiorem augetur habitus, ergo &amp;
+            <lb ed="#D" n="54"/>per actum minus remissum. Consequentia patet.
+            <lb ed="#D" n="55"/>Quia habitus infusus non auget, nisi meritorie,
+            er<lb ed="#D" n="56" break="no"/>go vbi maius meritum, est maius augmentum
+            An<lb ed="#D" n="57" break="no"/>tecedens probatur clare. Quia maius meritum est
+            <lb ed="#D" n="58"/>dare totam substantiam pauperibus ctiam per
+            a<lb ed="#D" n="59" break="no"/>ctum remissum, quam vnum denarium per actum
+            <lb ed="#D" n="60"/>intensum.
+            <anchor n="36"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1934"><lb ed="#D" n="65" type="fixed=394"/><milestone ed="#D" unit="p" rend="indent"/> Dico, quod argumentum petit dubium, an in
+            <lb ed="#D" n="66"/>augmento habitus habeatur respectus non ad
+            in<lb ed="#D" n="67" break="no"/>tensionem gradualem meritorij actus, sed ad
+            quan<lb ed="#D" n="68" break="no"/>titatem meriti. Et posset quidem haberi
+            probabili<lb ed="#D" n="69" break="no"/>ter, quod debeat solum haberi respectus ad
+            inten<lb ed="#D" n="70" break="no"/>sionem: quia videtur, quod augeatur habitus
+            meri<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>torie, sicut augeretur effectiue, si actus posset
+            au<lb ed="#D" n="72" break="no"/>gere.
+            <anchor n="37"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1957"><lb ed="#D" n="76" type="fixed=394"/><milestone ed="#D" unit="p" rend="indent"/> Sed si actus augeret effectiue habitum, augeret
+            <lb ed="#D" n="77"/>secundum intensionem gradualem, &amp; non
+            secun<lb ed="#D" n="78" break="no"/>dum meritum, vt patet de habitu acquisito, qui
+            au<lb ed="#D" n="79" break="no"/>getur ab actu meritorio, non secundum
+            proportio<lb ed="#D" n="80" break="no"/>nem meriti, sed secundum gradualem &amp; naturalem
+            <lb ed="#D" n="81"/>intensionem, ergo similiter videtur dicendum de
+            <lb ed="#D" n="82"/>habitu infuso. Confirmatur. Quia per actum
+            meri<lb ed="#D" n="83" break="no"/>torium virtutis acquisitae augetur habitus infusus.
+            <anchor n="38"/>ergo videtur,
+            <lb ed="#D" n="87"/>proportionabiliter sicut auget habitum acquisitum
+            <lb ed="#D" n="88"/>penes intensionem gradualem &amp; non penes
+            meri<lb ed="#D" n="89" break="no"/>tum: ita augeat habitum infusum.
+            <anchor n="39"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e1988"><lb ed="#D" n="93" type="fixed=394"/><milestone ed="#D" unit="p" rend="indent"/> Item quia sicut patet ex saperioribus,
+            augmen<lb ed="#D" n="94" break="no"/>tum charitatis non facit per se ad praemium, sed
+            so<lb ed="#D" n="95" break="no"/>lum ad intensiorem actum eliciendum. Praemium
+            <lb ed="#D" n="96"/>enim est respectu gloriae &amp; non charitatis: ergo
+            ra<lb ed="#D" n="97" break="no"/>tionabilius videtur, quod magis in intensione
+            cha<lb ed="#D" n="98" break="no"/>ritatis habe atur respectus ad intensionem
+            gradua<lb ed="#D" n="99" break="no"/>lem actus, quam ad meritum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2006"><lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Sed his non obstantibus dico probabilius ad
+            <lb ed="#D" n="101"/>dubium, quod etiam habitus charitatis &amp; alij
+            habi<lb ed="#D" n="102" break="no"/>tus infusi augentur secundum proportionem
+            meri<lb ed="#D" n="103" break="no"/>ti, &amp; non secundum intensionem gradualem actus.
+            <lb ed="#D" n="104"/>Probatur. Quia virtutes infusae sunt dona Dei, &amp;
+            <lb ed="#D" n="105"/>quodammodo praemia actuum bonorum, ergo
+            om<lb ed="#D" n="106" break="no"/>nino est tenendum, quod melioribus dantur
+            maio<lb ed="#D" n="107" break="no"/>ra dona, &amp; maiores virtutes: sic qui magis meretur,
+            <lb ed="#D" n="108"/>melior est, ergo magis augentur in eo virtutes,
+            quan<lb ed="#D" n="109" break="no"/>tumque alias habeat actus intensiores, sed non
+            ae<lb ed="#D" n="110" break="no"/>que meritorios.
+            <anchor n="40"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2035"><lb ed="#D" n="119" type="fixed=394"/><milestone ed="#D" unit="p" rend="indent"/> Tertio principaliter arguitur. Ponamus Petrum
+            <lb ed="#D" n="120"/>in charitate vt octo, &amp; habeat successiue duos actus
+            <lb ed="#D" n="121"/>meritorios vtrumque vt sex: &amp; Paulus item
+            ha<lb ed="#D" n="122" break="no"/>beat charitatem vt octo, &amp; habeat vnum actum
+            <lb ed="#D" n="123"/>vt quindecim. Arguitur sic. In Paulo augetur
+            chari<lb ed="#D" n="124" break="no"/>tas, ergo etiam in Petro, qui tamen habet actus
+            re<lb ed="#D" n="125" break="no"/>missos. Patet consequentia. Quia ae qualiter
+            mere<lb ed="#D" n="126" break="no"/>tur, &amp; ex praecedenti determinatione in augmento
+            <lb ed="#D" n="127"/>habituum, habetur solum respectus ad meritum,
+            er<lb ed="#D" n="128" break="no"/>go si augetur in Paulo etiam in Petro.
+            <anchor n="41"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2061"><lb ed="#D" n="136" type="fixed=394"/>Et quia tangitur, cadem difficultas, arguitur
+            quar<lb ed="#D" n="137" break="no"/>to, Quia actus in continuatione est meritorius, ergo
+            <lb ed="#D" n="138"/>quilibet actus quantumcunque remissus per
+            conti<lb ed="#D" n="139" break="no"/>nuationem potest peruenire ad meritum actus
+            inten<lb ed="#D" n="140" break="no"/>sioris: sed vt dictum est intensio fit ratione meriti, ergo
+            <pb ed="#D" n="395"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>per actum remissum augetur habitus. Vt v. g. si quis
+            <lb ed="#D" n="2"/>habeat habitum vt octo, &amp; eliciat actum vt
+            qua<lb ed="#D" n="3" break="no"/>tuor, ille actus per continuationem fit meritorius
+            <lb ed="#D" n="4"/>vt decem. Quia certum est, quod quanto maiori
+            <lb ed="#D" n="5"/>tempore continuatur, tanto magis meritorius: vt
+            <lb ed="#D" n="6"/>est communis sententia, &amp; experientia docet,
+            vi<lb ed="#D" n="7" break="no"/>detur, quod quilibet actus remissus augeat habitum
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2094"><lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Dico, quod ista duo argumenta petunt
+            du<lb ed="#D" n="9" break="no"/>bium; an data etiam opinione, quod habitus non
+            <lb ed="#D" n="10"/>augeatur per actum remissum, plures actus remissi
+            <lb ed="#D" n="11"/>possint augere habitum, vel etiam vnus actus
+            con<lb ed="#D" n="12" break="no"/>tinuatus possit aequiualere in merito vni actui
+            in<lb ed="#D" n="13" break="no"/>tenso. De quo dubio sunt tres opiniones.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2110"><lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Prima, quod quandocumque peruenitur ad
+            <lb ed="#D" n="15"/>meritum actus intensi siue per multiplicationem
+            a<lb ed="#D" n="16" break="no"/>ctuum, siue per continuationem vnius actus
+            auge<lb ed="#D" n="17" break="no"/>tur habitus. Quia sicut dictum est, intensio habitus
+            <lb ed="#D" n="18"/>fit ratione meriti, ergo si per multiplicationem
+            a<lb ed="#D" n="19" break="no"/>ctuum remissorum, siue per continuationem vnius
+            <lb ed="#D" n="20"/>actus remissi perueniatur ad aequale meritum vnius
+            <lb ed="#D" n="21"/>actus intensi, augebitur habitus infusus. Sed
+            con<lb ed="#D" n="22" break="no"/>tra. Quia videtur sequi, quod si per quemlibet
+            a<lb ed="#D" n="23" break="no"/>ctum quantumuis remissum augetur habitus,
+            vide<lb ed="#D" n="24" break="no"/>tur enim, quod per continuationem semper
+            venia<lb ed="#D" n="25" break="no"/>tur ad meritum actus intensi, maxime tenendo,
+            si<lb ed="#D" n="26" break="no"/>cut verum est, quod in quolibet instanti
+            continua<lb ed="#D" n="27" break="no"/>tionis libere continuatur. Item quia sanctus
+            Tho<lb ed="#D" n="28" break="no"/>mas, vt allegatum est in 1. dist. 17. q. 2 artic. 3.
+            di<lb ed="#D" n="29" break="no"/>cit, quod per multiplicationem actuum
+            remisso<lb ed="#D" n="30" break="no"/>rum non necessario augetur charitas. Et certe
+            do<lb ed="#D" n="31" break="no"/>ctores, qui negauerunt intensionem habituum per
+            <lb ed="#D" n="32"/>actus remissos, non admisissent, quod per
+            conti<lb ed="#D" n="33" break="no"/>nuationem aut multiplicationem talium actuum
+            <lb ed="#D" n="34"/>augetur habitus.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2158"><lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Ideo est secunda opinio, quod per actus
+            remis<lb ed="#D" n="36" break="no"/>sos neque continuatos neque multiplicatos
+            nun<lb ed="#D" n="37" break="no"/>quam augetur charitas: &amp; forte haec fuit opinio
+            <lb ed="#D" n="38"/>antiquorum.
+            <anchor n="42"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2171"><lb ed="#D" n="42" type="fixed=395"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra Certum est, quod per
+            continuatio<lb ed="#D" n="43" break="no"/>nem, vel frequentationem actuum remissorum fit
+            <lb ed="#D" n="44"/>aliquis melior, quam alius per vnicum actum
+            in<lb ed="#D" n="45" break="no"/>tensum. Et inconueniens videtur, quod qui melior
+            <lb ed="#D" n="46"/>est, non habeat maiora dona Dei, &amp; per
+            conse<lb ed="#D" n="47" break="no"/>quens maiores virtutes infusas, ergo talis
+            multipli<lb ed="#D" n="48" break="no"/>catio vel continuatio actuum sufficit ad
+            intensio<lb ed="#D" n="49" break="no"/>nem habitus,
+            <anchor n="43"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2193"><lb ed="#D" n="58" type="fixed=395"/><milestone ed="#D" unit="p" rend="indent"/> Ideo est tertia opinio media, quod per actus
+            <lb ed="#D" n="59"/>quidem remissos non augetur habitus, sed
+            adueni<lb ed="#D" n="60" break="no"/>ente aliquo actu intenso augetur habitus non
+            so<lb ed="#D" n="61" break="no"/>lum pro illo, sed etiam pro omnibus
+            praecedenti<lb ed="#D" n="62" break="no"/>bus quantumcumque remissis.
+            <anchor n="44"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2209"><lb ed="#D" n="70" type="fixed=395"/><milestone ed="#D" unit="p" rend="indent"/> Sed certe hoc videtur esse diuinatio, &amp; mere
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="71"/>voluntarium. Si enim ratione intensionis est
+            mesi<lb ed="#D" n="72" break="no"/>tum, &amp; in praecedentibus actibus remissis fuit
+            suffi<lb ed="#D" n="73" break="no"/>ciens meritum, commentum videtur, quod
+            opor<lb ed="#D" n="74" break="no"/>tet expectare aliquem actum, qui per se sit sufficiens
+            <lb ed="#D" n="75"/>ad augendum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2228"><lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Sanctus Thomas ponit exemplum de guttis
+            ca<lb ed="#D" n="77" break="no"/>uantibus lapidem, quod vltima cauat virtute
+            prae<lb ed="#D" n="78" break="no"/>cedentium: &amp; ira est de actibus meritorijs. Vnde
+            <lb ed="#D" n="79"/>videtur, quod posito aliquo actu remisso cum
+            prae<lb ed="#D" n="80" break="no"/>cedentibus augetur habitus, qui tamen per se non
+            <lb ed="#D" n="81"/>sufficeret augere, sicut est de gutta, quae cauat
+            la<lb ed="#D" n="82" break="no"/>pidem.
+            <anchor n="45"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2248"><lb ed="#D" n="90" type="fixed=395"/><milestone ed="#D" unit="p" rend="indent"/> Dubium est, quae sit verior de istis opinionibus
+            <lb ed="#D" n="91"/>Quod probabilius mihi videtur, dicam per
+            propo<lb ed="#D" n="92" break="no"/>sitiones.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2257"><lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Prima contra sententiam multorum
+            scholasti<lb ed="#D" n="94" break="no"/>corum. Meritum nullo modo proportionatur
+            in<lb ed="#D" n="95" break="no"/>tensioni, hoc est, si dilectio Dei est intensa vt tria,
+            <lb ed="#D" n="96"/>est meritoria vt tria, non oportet, quod dilectio vt
+            <lb ed="#D" n="97"/>quatuor sit meritoria vt quatuor.
+            <anchor n="46"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2273"><lb ed="#D" n="99" type="fixed=395"/>Secunda. Non solum non proportionatur
+            me<lb ed="#D" n="100" break="no"/>ritum intensioni, sed nec magna multitudo actuum
+            <lb ed="#D" n="101"/>remissorum aequiualet vni actui intenso &amp; perfecto.
+            <anchor n="47"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2283"><lb ed="#D" n="103" type="fixed=395"/>Hoc est, volo dicere, quod magis meritoria est
+            <lb ed="#D" n="104"/>vna dilectio perfecta, quae sit v. g. vt decem, quam
+            <lb ed="#D" n="105"/>centum imperfectae, quarum quaelibet sit vt vnum.
+            <anchor n="48"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2293"><lb ed="#D" n="110" type="fixed=395"/><milestone ed="#D" unit="p" rend="indent"/> Probantur ambae propositiones. Quia
+            difficul<lb ed="#D" n="111" break="no"/>tas multum facit ad meritum: &amp; difficilius est
+            ha<lb ed="#D" n="112" break="no"/>bere vnam dilectionem perfectam, quam centum
+            <lb ed="#D" n="113"/>imperfectas.
+            <anchor n="49"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2307"><lb ed="#D" n="117" type="fixed=395"/><milestone ed="#D" unit="p" rend="indent"/> Item quia magis conforme est praecepto de
+            di<lb ed="#D" n="118" break="no"/>lectione Dei diligere semel Deum ex magno
+            cona<lb ed="#D" n="119" break="no"/>tu, quam tepide &amp; remisse, quia praeceptum est, vt
+            <lb ed="#D" n="120"/>toto corde diligamus. Item perfectior est vna
+            ora<lb ed="#D" n="121" break="no"/>tio cum magna deuotione &amp; attentione, quam
+            <lb ed="#D" n="122"/>multae tepidae &amp; remissae. Et confirmatur totum
+            <lb ed="#D" n="123"/>hoc. Quia certe in aestimatione rerum pluris
+            aesti<lb ed="#D" n="124" break="no"/>matur vna res perfecta in sua specie, quam decem
+            <lb ed="#D" n="125"/>imperfectae, vt patet in margaritis. Pretiosior enim
+            <lb ed="#D" n="126"/>est adamas magnitudinis auellanae, quam centum
+            <lb ed="#D" n="127"/>adamantes minuti etiamsi omnes simul sint
+            maio<lb ed="#D" n="128" break="no"/>ris ponderis: &amp; hoc in omni genere margaritarum.
+            <lb ed="#D" n="129"/>Item in animabus pluris est equus vnus quam
+            de<lb ed="#D" n="130" break="no"/>cem imperfecti &amp; inualidi. Ita certe est in
+            minori<lb ed="#D" n="131" break="no"/>bus. Maioris pretij est vnum opus &amp; officium
+            vir<lb ed="#D" n="132" break="no"/>tutis perfectae, quam multa imperfecta &amp; minuta,
+            <lb ed="#D" n="133"/>etiam in eadem specie.
+            <anchor n="50"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2349"><lb ed="#D" n="139" type="fixed=395"/><milestone ed="#D" unit="p" rend="indent"/> Tertia. Idem est dicendum de continuatione.
+            <lb ed="#D" n="140"/>Est enim ridicula &amp; absurda caleulat io scholastico
+            <pb ed="#D" n="396"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>rum. Vt si quis in elicione actus mereatur vr
+            de<lb ed="#D" n="2" break="no"/>cem, quod in quolibet instanti continuation is
+            tan<lb ed="#D" n="3" break="no"/>tumdem meretur. Dico enim, quod nisi sit magna
+            <lb ed="#D" n="4"/>continuatio &amp; perseuer antia in actu, non
+            duplica<lb ed="#D" n="5" break="no"/>tus meritum, licet possit esse tanta continuatio, &amp;
+            <lb ed="#D" n="6"/>perseuerantia, vt etiam sit maius meritum in
+            con<lb ed="#D" n="7" break="no"/>tinuatione quam in elicione.
+            <anchor n="51"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2378"><lb ed="#D" n="18" type="fixed=396"/><milestone ed="#D" unit="p" rend="indent"/> Quarta. Quandocumque peruenitur ad
+            me<lb ed="#D" n="19" break="no"/>rium ae quale cum actu intenso siue per
+            multiplica<lb ed="#D" n="20" break="no"/>tionem siue per continuationem, sine dubio augetur
+            <lb ed="#D" n="21"/>habitus. Sed hoc non ira frequenter contingit, vt
+            <lb ed="#D" n="22"/>dictum est. Probatur propositio sicut probatum
+            <lb ed="#D" n="23"/>est, quia talis est aeque bonus, sicut alius est per
+            a<lb ed="#D" n="24" break="no"/>ctum intensum, ergo habet etiam aequales virtutes.
+            <lb ed="#D" n="25"/>Videtur enim inconueniens, quod qui est melior
+            <lb ed="#D" n="26"/>non habeat maiorem charitatem. Si ergo quis sit
+            <lb ed="#D" n="27"/>melior per multiplicationem aut continuationem,
+            <lb ed="#D" n="28"/>quam alius per intensionem, ergo habebit
+            maio<lb ed="#D" n="29" break="no"/>rem charitatem. Item quia augmentum est
+            quo<lb ed="#D" n="30" break="no"/>dammodo premium, ergo si est sufficiens meritum,
+            <lb ed="#D" n="31"/>erit etiam augmentum.
+            <anchor n="52"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2413"><lb ed="#D" n="36" type="fixed=396"/><milestone ed="#D" unit="p" rend="indent"/> Item profecto absurdum videtur, quod qui
+            <lb ed="#D" n="37"/>habet charitatem vt centum, &amp; orans per actum
+            <lb ed="#D" n="38"/>meritorium vt quinquaginta per totum diem non
+            <lb ed="#D" n="39"/>mereatur augmentum charitatis. Hoc videtur
+            con<lb ed="#D" n="40" break="no"/>forme dicto S. Thomae vbi supra. 2. 2. q. 24. art.
+            <lb ed="#D" n="41"/>6. dicentis quod quilibet actus meretur augmentum,
+            <lb ed="#D" n="42"/>quanquam non statim augetur, sed cum sufficienter se
+            <lb ed="#D" n="43"/>disposuerit Videtur, quod haec dispositio sit, quando
+            <lb ed="#D" n="44"/>peruenitur ad meritum aequale cum actu intenso.
+            <anchor n="53"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2437"><lb ed="#D" n="47" type="fixed=396"/><milestone ed="#D" unit="p" rend="indent"/> Et per hoc patet ad tertium &amp; quartum
+            argu<lb ed="#D" n="48" break="no"/>mentum.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2444"><lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Quia videtur sequi ex
+            o<lb ed="#D" n="50" break="no"/>pinione, quod quantumcunque quis agat ex toto
+            <lb ed="#D" n="51"/>conatu, nunquam in continuatione augetur
+            habi<lb ed="#D" n="52" break="no"/>tus: consequens videtur inconueniens, scilicet, quod
+            <lb ed="#D" n="53"/>nihil operetur ad augmentum habitus, quod
+            ali<lb ed="#D" n="54" break="no"/>quis diu perseueret in bono actu. Sequela autem
+            <lb ed="#D" n="55"/>videtur probari exempli gratia, quod Petrus habens
+            <lb ed="#D" n="56"/>habitum vt quatuor eliciat actum vt octo in, primo
+            <lb ed="#D" n="57"/>instanti habitus fiet aequalis actui per supradicta,
+            <lb ed="#D" n="58"/>&amp; actus manebit aequalis, vt supponimus in
+            con<lb ed="#D" n="59" break="no"/>tinuatione, &amp; per opinionem actus aequalis non
+            <lb ed="#D" n="60"/>augebit habitum, ergo nunquam in continuatione
+            <lb ed="#D" n="61"/>augebitur habitus.
+            <anchor n="54"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2478"><lb ed="#D" n="68" type="fixed=396"/><milestone ed="#D" unit="p" rend="indent"/> Dico. Iam dictum est, quod in augmento
+            ha<lb ed="#D" n="69" break="no"/>bituum infusorum habetur respectus solum meriti. Er
+            <lb ed="#D" n="70"/>in continuatione poterit peruenire ad maius
+            meri<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>tu, quam sit latitudo habitus, vel quam esset
+            meri<lb ed="#D" n="72" break="no"/>tum vnius actus intensioris: &amp; sic augebitur habitos.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2492"><lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Sequitur, quod caeteris
+            pa<lb ed="#D" n="74" break="no"/>ribus esset melioris conditionis, qui elicit primum
+            <lb ed="#D" n="75"/>actum remissum, &amp; postea intensum quam e
+            con<lb ed="#D" n="76" break="no"/>trario qui prius elicit actum intensum &amp; postea
+            re<lb ed="#D" n="77" break="no"/>missum verbi gratia. Petrus habens charitatem vt
+            <lb ed="#D" n="78"/>octo eliciat primum actum vt quinque, postea vt
+            <lb ed="#D" n="79"/>decem, per regulam positam augetur habitus per
+            <lb ed="#D" n="80"/>septem gradus, quia iam meritum peruenit ad
+            octo<lb ed="#D" n="81" break="no"/>decim gradus. Et si e contrario eliciat primum
+            a<lb ed="#D" n="82" break="no"/>ctum vt decem, &amp; postea vt quinque, solum
+            auge<lb ed="#D" n="83" break="no"/>tur habitus per duos gradus. Probatur. Quia statim
+            <lb ed="#D" n="84"/>cum primum eliciat actum vt decem, iam habitus
+            <lb ed="#D" n="85"/>auctus est per duos gradus, scilicet, vsque ad decem,
+            <lb ed="#D" n="86"/>&amp; per actum vt quinque sequentem non augetur
+            <lb ed="#D" n="87"/>habitus, ergo omnino sequitur illatum, quod ordo
+            <lb ed="#D" n="88"/>ille actuum multum facit ad augmentum, quod
+            vi<lb ed="#D" n="89" break="no"/>detur absurdum.
+            <anchor n="55"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2534"><lb ed="#D" n="95" type="fixed=396"/><milestone ed="#D" unit="p" rend="indent"/> Dico primo fortasse, quod hoc argumentum &amp;
+            <lb ed="#D" n="96"/>alia similia ostendunt, quod nostra opinio non caret
+            <lb ed="#D" n="97"/>etiam calumnia nec bene se expedit a dubijs
+            difficul<lb ed="#D" n="98" break="no"/>tatibus: &amp; fortasse quod oportet ponere aliam
+            opi<lb ed="#D" n="99" break="no"/>nionem distinctam a tribus recitatis.
+            <anchor n="56"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2550"><lb ed="#D" n="105" type="fixed=396"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dico, quod consequens non est maius
+            <lb ed="#D" n="106"/>inconueniens concedere, quam concedere de
+            habi<lb ed="#D" n="107" break="no"/>tu acquisito. De quo oportet concedere, quod si
+            <lb ed="#D" n="108"/>quis habet habitum vt octo, &amp; eliciat primo actum
+            <lb ed="#D" n="109"/>vt nouem, &amp; postea vt decem, quilibet actus auget
+            <lb ed="#D" n="110"/>habitum, quia semper inuenit habitum
+            remissio<lb ed="#D" n="111" break="no"/>rem. Si autem mutato ordine primo eliciat actum
+            <lb ed="#D" n="112"/>vt decem, &amp; postea vt nouem, prius quidem auget
+            <lb ed="#D" n="113"/>habitum, sed secundo non, quia inuenit iam actum
+            <lb ed="#D" n="114"/>intensiorem se. Imo de alijs agentibus naturalibus
+            <lb ed="#D" n="115"/>videtur, quod oportet simile concedere. Si enim
+            <lb ed="#D" n="116"/>primo adhibeat calefactiuum vt quatuor, &amp; postea
+            <lb ed="#D" n="117"/>calefectiuum vt octo, vtrumque producit, vel auget
+            <lb ed="#D" n="118"/>calorem. Si autem mutetur ordo, &amp; primo ad
+            hi<lb ed="#D" n="119" break="no"/>beatur calefactiuum vt octo, &amp; postea vt quatuor,
+            <lb ed="#D" n="120"/>nihil facit, vt declaratum est.
+            <anchor n="57"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2589"><lb ed="#D" n="122" type="fixed=396"/>Quanquam re vera non est simile. Quia in
+            ha<lb ed="#D" n="123" break="no"/>bitibus infusis actus remissus &amp; intensus
+            computa<lb ed="#D" n="124" break="no"/>tur pro vno actu quantum ad meritum, &amp; possunt
+            <lb ed="#D" n="125"/>facere vnum augmentum, quod non potest dici de
+            <lb ed="#D" n="126"/>acquisito.
+            <anchor n="58"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2603"><lb ed="#D" n="133" type="fixed=396"/><milestone ed="#D" unit="p" rend="indent"/> Septimo arguitur. Quia saltem sequitur, quud
+            <lb ed="#D" n="134"/>si quis ex habitu intenso habet solum vnum actum
+            <lb ed="#D" n="135"/>acquisitum, qui ctiam per continuationem non
+            <lb ed="#D" n="136"/>perueniat ad meritum intensum, sequitur, inquam,
+            <lb ed="#D" n="137"/>quod pro illo actu nunquam recipiet augmentum
+            <lb ed="#D" n="138"/>charitatis, cum tamen illo actu fiat melior: aloquin
+            <lb ed="#D" n="139"/>non habet illum actum caeteris paribus. Dico,
+            <lb ed="#D" n="140"/>omnino consequens videtur concedendum
+            secun<pb ed="#D" n="397"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>dum hanc opinionem, &amp; satis est, quod augetur
+            <lb ed="#D" n="2"/>gratia.
+            <anchor n="59"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2633"><lb ed="#D" n="5" type="fixed=397"/><milestone ed="#D" unit="p" rend="indent"/> Ex omnibus relinquitur, quod de augmento
+            gra<lb ed="#D" n="6" break="no"/>tiae eadem est opinio nominaltum. Primo (alias imo)
+            <lb ed="#D" n="7"/>modernorum &amp; S. Thom. Differunt tamen ab
+            opi<lb ed="#D" n="8" break="no"/>nione Scoti.
+            <anchor n="60"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2646"><lb ed="#D" n="11" type="fixed=397"/><milestone ed="#D" unit="p" rend="indent"/> Secundo relinquitur, quod profecto non est
+            <lb ed="#D" n="12"/>certum sed valde dubium, quomodo fiat
+            augmen<lb ed="#D" n="13" break="no"/>tum charitatis &amp; virtutum infusarum. Neque mihi
+            <lb ed="#D" n="14"/>per omnia placet etiam opinio S. Thomae recitata:
+            <lb ed="#D" n="15"/>neque possum ex sententia satis facere dubijs
+            emer<lb ed="#D" n="16" break="no"/>gentibus ex illa.
+            <anchor n="61"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2664"><lb ed="#D" n="18" type="fixed=397"/>Tertio videtur tamen quantum ad hoc
+            probabi<lb ed="#D" n="19" break="no"/>lior, quod non per quenlibet actum augetur charitas.
+            <anchor n="62"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2672"><lb ed="#D" n="21" type="fixed=397"/>Quarto. Posset nihilominus defendi
+            probabili<lb ed="#D" n="22" break="no"/>ter, quod per quemlibet actum, non ad modum
+            <lb ed="#D" n="23"/>quidem, quo aduersarij putant, sed vt dicamus, quod
+            <lb ed="#D" n="24"/>charitas vt decem augetur per actus vt duodecim
+            <lb ed="#D" n="25"/>per duos gradus, &amp; per actum vt sex per vnum
+            gra<lb ed="#D" n="26" break="no"/>dum, &amp; per actum vt tria per dimidium etiam sic
+            <lb ed="#D" n="27"/>probabiliter.
+            <anchor n="63"/>
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2691"><lb ed="#D" n="36" type="fixed=397"/><milestone ed="#D" unit="p" rend="indent"/> Et demum in hac materia facilius esse mihi
+            di<lb ed="#D" n="37" break="no"/>cere, quod est falsum quam quod est verum.
+            <anchor n="64"/>
+          </p>
+        </div>
+        <div xml:id="fvrdac-a2w9cd-Dd1e2702">
+          <head xml:id="fvrdac-a2w9cd-Hd1e2704">Pars 2</head>
+          <head xml:id="fvrdac-a2w9cd-Hd1e2706" type="question-title">De diminutione caritatis</head>
+          <p xml:id="fvrdac-a2w9cd-d1e2709"><lb ed="#D" n="42" type="fixed=397"/><milestone ed="#D" unit="p" rend="indent"/> Secunda pars de diminutione
+            <lb ed="#D" n="43"/>charitatis.
+          </p>
+          <p xml:id="fvrdac-a2w9cd-d1e2716"><lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> In secunda parte relectionis agendum est de
+            di<lb ed="#D" n="45" break="no"/>minutione charitatis. Duobus autem modis
+            so<lb ed="#D" n="46" break="no"/>lum imaginari potest aut disputari, quod charitas
+            <lb ed="#D" n="47"/>diminuatur. Vno modo per peccatum veniale, &amp;
+            <lb ed="#D" n="48"/>secundo per peccatum mortale: ita quod ratione
+            il<lb ed="#D" n="49" break="no"/>lius aliquis ad minorem charitatem &amp; gratiam
+            re<lb ed="#D" n="50" break="no"/>surgat, quam prius habuerat.
+          </p>
+          <div xml:id="fvrdac-a2w9cd-Dd1e2734">
+            <head xml:id="fvrdac-a2w9cd-Hd1e2736">Dubium 1</head>
+            <head xml:id="fvrdac-a2w9cd-Hd1e2738" type="question-title">An per peccatum veniale diminuatur caritas vel gratia</head>
+            <p xml:id="fvrdac-a2w9cd-d1e2741"><lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> De primo modo dubitatur, an per peccatum
+              <lb ed="#D" n="52"/>veniale diminuatur charitas vel gratia. Et videtur,
+              <lb ed="#D" n="53"/>quod sic. Quia quanto crescit offensa, tanto
+              minui<lb ed="#D" n="54" break="no"/>tur gratia, vt patet in omni vita ciuili. Tanto enim
+              <lb ed="#D" n="55"/>aliquis cadit a gratia alicuius, quantum ille offendit:
+              <lb ed="#D" n="56"/>sed veniale peccatum est offensa Dei, ergo minuit
+              <lb ed="#D" n="57"/>charitatem &amp; gratiam.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2759"><lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> In contrarium est. Quia sequitur, quod
+              multi<lb ed="#D" n="59" break="no"/>plicatis venialibus tollerentur gratia &amp; charitas.
+              <lb ed="#D" n="60"/>Omne enim finitum per ablationem finiti
+              consu<lb ed="#D" n="61" break="no"/>mitur.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2770"><lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Dico. Opinio est Altisiodorensis celebrata in
+              <lb ed="#D" n="63"/>scholis, quod peccata venialia immutent charira
+              <lb ed="#D" n="64"/>tem. Quae impugnatur ab omnibus doctoribus
+              <lb ed="#D" n="65"/>tam antiquis, quam modernis. De qua opinione
+              <lb ed="#D" n="66"/>&amp; quaestione dico per duas propositiones.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2784"><lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Prima Opinio Altisiodorensis non tam
+              impro<cb ed="#D" n="b"/><lb ed="#D" n="68" break="no"/>babilis est, sicut solet videri in scholis. Probatur.
+              <lb ed="#D" n="69"/>Quia pro illa sunt argumenta habentia
+              apparen<lb ed="#D" n="70" break="no"/>tiam, &amp; argumenta quae solent fieri contra illam,
+              <lb ed="#D" n="71"/>toluuntur apparenter ergo opinio illa est
+              probabi<lb ed="#D" n="72" break="no"/>lis. Argumenta pro illa opmnione sunt.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2801"><lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Primum quod factum est non debet videri ita
+              <lb ed="#D" n="74"/>infirmum. Si enim non im agmaremur gratiam esse
+              <lb ed="#D" n="75"/>habitum, sed hominem esse gratum Deo per
+              vo<lb ed="#D" n="76" break="no"/>luntatem diuinam, quae habet illum acceptuin,
+              si<lb ed="#D" n="77" break="no"/>cut homo est gratus Regi non per aliquem
+              habi<lb ed="#D" n="78" break="no"/>tum, facile esset mtelligere, quomodo per paruas
+              <lb ed="#D" n="79"/>offensas scilicet peccata venialia homo redderetur
+              <lb ed="#D" n="80"/>minus gratus, sicut etiam homo est minus gratus
+              a<lb ed="#D" n="81" break="no"/>mico per multiplicationem etiam leuium
+              offensa<lb ed="#D" n="82" break="no"/>rum. Et certe licet arguere ab humanis ad diuma,
+              <lb ed="#D" n="83"/>non est dubium, quin hoc sit in vsu hominum etiam
+              <lb ed="#D" n="84"/>bonorum, vt minuatur amicitia per
+              multiplicatio<lb ed="#D" n="85" break="no"/>nem etiam leuium offensarum, quae tamen non
+              suf<lb ed="#D" n="86" break="no"/>ficiunt tollere amicitiam. Nescio ergo, vnde nos
+              <lb ed="#D" n="87"/>diuinamus, quod sumus ira amici Dei, &amp; ita grati
+              <lb ed="#D" n="88"/>post infmnitam multitudinem peccatorum
+              venia<lb ed="#D" n="89" break="no"/>lium.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2840"><lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Pro eadem opinione arguitur. Quia ex
+              multi<lb ed="#D" n="91" break="no"/>plicatione peccatorum venialium redditur homo
+              <lb ed="#D" n="92"/>minus promptus ad actus charitatis, &amp; aliarum
+              vir<lb ed="#D" n="93" break="no"/>tutum. Minuunt enim feruorem charitatis, vt
+              do<lb ed="#D" n="94" break="no"/>ctores concedunt, signum est ergo, quod habitus est
+              <lb ed="#D" n="95"/>minor. Maior enim habitus maiorem feruorem
+              fa<lb ed="#D" n="96" break="no"/>cit, &amp; maiorem promptitudinem &amp; firmitatem,
+              cu<lb ed="#D" n="97" break="no"/>ius contrarium experiuntur, qui habent
+              consuetu<lb ed="#D" n="98" break="no"/>dinem peccandi venialiter.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2862"><lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum in contrarium, quando
+              ar<lb ed="#D" n="100" break="no"/>gumentantur: sequitur, quod per mul. iplicationem
+              <lb ed="#D" n="101"/>venialium tandem tolleretur charitas &amp; gratia:
+              ali<lb ed="#D" n="102" break="no"/>qui dicunt, quod quando gratia peruenit ad illum
+              <lb ed="#D" n="103"/>gradum, qui possit tolli per vnum veniale, iam id
+              <lb ed="#D" n="104"/>veniale fit mortale ex illa circunstantia. Contra
+              <lb ed="#D" n="105"/>hoc est argumentum. Quia quilibet inuincibiliter
+              <lb ed="#D" n="106"/>ignorat illam circunstantiam: nullus enim potest
+              <lb ed="#D" n="107"/>scire, quando gratia est in tali statu. Irem oportet
+              <lb ed="#D" n="108"/>confiteri de tali mortali pecccato, quod non est
+              du<lb ed="#D" n="109" break="no"/>bium, quin inueniretur in multis, qui cauenres a
+              <lb ed="#D" n="110"/>mortalibus, tamen habent magnam consue tudmem
+              <lb ed="#D" n="111"/>venialium: nullus autem hactenus inuentus est, qui
+              <lb ed="#D" n="112"/>de hoc confitetur, nec deberet, nec quisquam tale
+              <lb ed="#D" n="113"/>consilium dedit, ergo.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2897"><lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Item arguitur. Quia peccatum mortale, quod
+              <lb ed="#D" n="115"/>tollit gratiam, non est grauius mortaliter seipso sine
+              <lb ed="#D" n="116"/>tali circunstantia: Occidere enim hominem in co
+              <lb ed="#D" n="117"/>qui erat in gratia non est grauius, vel saltem non est
+              <lb ed="#D" n="118"/>grauius mortaliter, quam in eo qui est extra
+              gra<lb ed="#D" n="119" break="no"/>tiam: ergo per hoc, quod mendacium tolleret
+              gra<lb ed="#D" n="120" break="no"/>tiam, non mutaret speciem, nec esset in infinitum
+              <lb ed="#D" n="121"/>grauius.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2917"><lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Item arguitur. Praesupponitur vnum falsum,
+              <lb ed="#D" n="123"/>quod aliquis teneatur ad conseruationem gratiae ex
+              <lb ed="#D" n="124"/>(peciali praecepto, quod non est verum. Qui enim
+              <lb ed="#D" n="125"/>est in gratia, &amp; adulterat, non peccat contra duo
+              <lb ed="#D" n="126"/>praecepta, sed solum contra praeceptum non
+              adul<lb ed="#D" n="127" break="no"/>terandi.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2934"><lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Er ideo alij aliter respondent, quod secundum
+              <lb ed="#D" n="129"/>peccatum, etiam si sit aequale cum primo, non
+              tan<lb ed="#D" n="130" break="no"/>tum tollit sicut primum, sed solum
+              proportionabi<lb ed="#D" n="131" break="no"/>liter, puta si primum tollit vnum gradum, secundum
+              <lb ed="#D" n="132"/>tollit dimidium. &amp; tertium quartam gradus partem: &amp;
+              <lb ed="#D" n="133"/>sic consequenter, clarum est, quod si ita fieret, etiamsi
+              <lb ed="#D" n="134"/>in infinitum multiplicarentur peccata, nunquam omnino
+              <lb ed="#D" n="135"/>tolleretur gratia. Sed isti nullam rationem afferunt,
+              <lb ed="#D" n="136"/>quare secundum peccatum non auferat tantum sicut
+              pri<lb ed="#D" n="137" break="no"/>mum, nisi solum quia sequitur inconueniens, quod non est
+              <pb ed="#D" n="398"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>satisfacere ad argumenta: &amp; videtur voluntaria
+              so<lb ed="#D" n="2" break="no"/>lutio.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e2967"><lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Et ideo aliter dico etiam, quod nullum
+              pecca<lb ed="#D" n="4" break="no"/>tum veniale potest tollere gratiam, dato quod
+              quili<lb ed="#D" n="5" break="no"/>bet tollat partem gratiae. Et ratio est. Quia sicut
+              <lb ed="#D" n="6"/>augmentum gratiae est quodammodo praemium: ita
+              <lb ed="#D" n="7"/>diminutio est poena: si autem aliquod veniale
+              om<lb ed="#D" n="8" break="no"/>nino tolleret gratiam, id puniretur plusquam
+              om<lb ed="#D" n="9" break="no"/>nia venialia praecedentia. Manifestum est enim
+              <lb ed="#D" n="10"/>quod maius malum, &amp; grauior poena est priuari vno
+              <lb ed="#D" n="11"/>gradu gratiae apud eum, qui solum habet illum
+              gra<lb ed="#D" n="12" break="no"/>dum, quam priuari centum gradibus apud illum,
+              <lb ed="#D" n="13"/>qui habet ducentos. Peius est enim cadere a gratia,
+              <lb ed="#D" n="14"/>quam cum gratia venire ad minimum. Et si
+              dicere<lb ed="#D" n="15" break="no"/>mus, quod si quis habet decem gradus gratiae, per
+              <lb ed="#D" n="16"/>peccatum veniale perdit vnum gradum, &amp; per
+              a<lb ed="#D" n="17" break="no"/>lia venialia multiplicata possunt perdi nouem: sed
+              <lb ed="#D" n="18"/>cum venitur ad decem nullum veniale, nec
+              quae<lb ed="#D" n="19" break="no"/>cunque venialia possunt tollere totum illum
+              gra<lb ed="#D" n="20" break="no"/>dum, sed poterunt vel dimidium, vel tres partes
+              tol<lb ed="#D" n="21" break="no"/>lere: Neque hoc est voluntarie dictum. Quia
+              gra<lb ed="#D" n="22" break="no"/>uius est habenti vnum gradum perdere dimidium,
+              <lb ed="#D" n="23"/>quam habenti centum perdere decem. Sicut &amp;
+              <lb ed="#D" n="24"/>maior poena est habenti decem aureos perdere
+              om<lb ed="#D" n="25" break="no"/>nes, quam habenti mille perdere viginti. Et
+              gra<lb ed="#D" n="26" break="no"/>uius est habenti decem perdere nouem, quam
+              ha<lb ed="#D" n="27" break="no"/>benti centum perdere quinquaginta: &amp; hoc modo
+              <lb ed="#D" n="28"/>possamus elabi ex argumento.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e3026"><lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Si hoc non placet, posset aliter dici, quod
+              ve<lb ed="#D" n="30" break="no"/>nialia possibilia in tota vita vnius hominis sunt
+              cer<lb ed="#D" n="31" break="no"/>ta &amp; determinata, cum sit certum tempus: &amp; per
+              <lb ed="#D" n="32"/>consequens quamuis posset esse immensa
+              multipli<lb ed="#D" n="33" break="no"/>catio: est tamen certa. Est enim aliquis
+              determina<lb ed="#D" n="34" break="no"/>tus numerus actuum, quos potest aliquis habere in
+              <lb ed="#D" n="35"/>vna hora, &amp; per consequens ctiam in tota vita,
+              <lb ed="#D" n="36"/>quae constat ex finitis horis. Hoc supposito ego
+              di<lb ed="#D" n="37" break="no"/>cerem, quod minima gratia, vt puta, baptismalis
+              <lb ed="#D" n="38"/>vel quaecunque alia habet plures partes quam sunt
+              <lb ed="#D" n="39"/>peccata possibilia in tota hominis vita, &amp; vnum
+              pec<lb ed="#D" n="40" break="no"/>catum veniale non potest tollere, nisi vnam
+              parti<lb ed="#D" n="41" break="no"/>culam ex illis. Vt si dicamus, quod venialia
+              possi<lb ed="#D" n="42" break="no"/>bilia sunt decies centum mille dico, quod
+              quaecun<lb ed="#D" n="43" break="no"/>que gratia ad minus habet decies centum mille
+              <lb ed="#D" n="44"/>gradus aut particulas, &amp; quodlibet veniale potest
+              <lb ed="#D" n="45"/>tollere vnam particulam: &amp; sic patet, quod
+              nun<lb ed="#D" n="46" break="no"/>quam peruenitur ad vltimum. Nec hoc esset tam
+              <lb ed="#D" n="47"/>absurdum.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e3070"><lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Et si nec hoc quidem satisfaceret, dicerem
+              ad<lb ed="#D" n="49" break="no"/>huc, quod siquis diu viuit in gratia, &amp; non peccat
+              <lb ed="#D" n="50"/>mortaliter, dato quod commitat multa venialia,
+              <lb ed="#D" n="51"/>impossibile est, quin saepe mereatur, &amp; augeat
+              gra<lb ed="#D" n="52" break="no"/>tiam. Et sic etiam si venialia diminuant charitatem,
+              <lb ed="#D" n="53"/>ex alia parte augebitur plus, quam minuetur: &amp;
+              <lb ed="#D" n="54"/>iterum euadimus illud inconueniens, quod
+              argu<lb ed="#D" n="55" break="no"/>mentum petebat.
+              <anchor n="65"/>
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e3092"><lb ed="#D" n="63" type="fixed=398"/><milestone ed="#D" unit="p" rend="indent"/> Et potest confirmari totum hoc, Quia
+              tempe<lb ed="#D" n="64" break="no"/>rantia acquisita, &amp; aliae virtutes minuuntur per
+              pec<lb ed="#D" n="65" break="no"/>cata venialia contraria illis virtutibus: &amp; tamen
+              <lb ed="#D" n="66"/>nunquam possunt taliter corrumpere virtutem. Si
+              <lb ed="#D" n="67"/>enim quis semel habeat virtutem temperantiae,
+              <lb ed="#D" n="68"/>quantumcumque offendat venialiter in materia
+              <lb ed="#D" n="69"/>temperantiae, nunquam desinet esse temperatus: &amp;
+              <lb ed="#D" n="70"/>sic posset defendi sententia Altisiod orensis.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e3112"><cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Sed hoc non obstante est secunda propositio
+              <lb ed="#D" n="72"/>Opinio communis &amp; contra Altisiod. est long
+              <lb ed="#D" n="73"/>probabilior, &amp; quantum ego puto, verior. Et
+              prae<lb ed="#D" n="74" break="no"/>ter argumenta communia contra Altisio.
+              argumen<lb ed="#D" n="75" break="no"/>tor sic contra illum. Quia sequitur quod charita
+              <lb ed="#D" n="76"/>simul augetur &amp; minuitur: quia potest quis merer
+              <lb ed="#D" n="77"/>&amp; peccare venialiter simul, vt certum est.
+              <anchor n="66"/>
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e3135"><lb ed="#D" n="88" type="fixed=398"/><milestone ed="#D" unit="p" rend="indent"/> Consequens autem videtur non solum falsum,
+              <lb ed="#D" n="89"/>sed impossibile &amp; male intelligibile. Quoniam
+              <lb ed="#D" n="90"/>non potest esse, quod qualitas non intensa pro
+              eo<lb ed="#D" n="91" break="no"/>dem instanti augeatur, &amp; diminuatur.
+              Confirma<lb ed="#D" n="92" break="no"/>tur. Quia si charitas sit vt decem, &amp; peccet quis
+              ve<lb ed="#D" n="93" break="no"/>nialiter peccato, quo meretur perdere vnum
+              gra<lb ed="#D" n="94" break="no"/>dum, &amp; mereatur augmentum vnius gradus, hic
+              <lb ed="#D" n="95"/>nulla mutatio fiet in charitate, sed manebit vt
+              de<lb ed="#D" n="96" break="no"/>cem, sicut prius erat, quod videtur ridiculum
+              dice<lb ed="#D" n="97" break="no"/>re, quod mereatur quis augmentum, &amp; non detur
+              <lb ed="#D" n="98"/>ei. Item quia quaero, si postea remittitur veniale,
+              <lb ed="#D" n="99"/>an restituatur gradus gratiae amissus nec ne? Si
+              di<lb ed="#D" n="100" break="no"/>cas quod sic. frustra ergo fingimus illam
+              diminu<lb ed="#D" n="101" break="no"/>tionem, cum oporteat dicere, quod quando
+              remit<lb ed="#D" n="102" break="no"/>tuntur venialia, iterum reditur ad pristinum statum.
+              <lb ed="#D" n="103"/>Si autem neges: Contra, quia non debent esse
+              pe<lb ed="#D" n="104" break="no"/>ioris conditionis venialia, quam mortalia.
+            </p>
+            <p xml:id="fvrdac-a2w9cd-d1e3174"><lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Respondeo, quod per poenitentiam redit
+              ho<lb ed="#D" n="106" break="no"/>mo ad pristinum statum, &amp; restituitur amissa
+              gra<lb ed="#D" n="107" break="no"/>tia, ergo multo magis per poenitentiam venialium
+              <lb ed="#D" n="108"/>restituetur amissa gratia per venialia.
+              Confirma<lb ed="#D" n="109" break="no"/>tur. Quia cum venialia remittuntur, &amp; per
+              quod<lb ed="#D" n="110" break="no"/>libet sacramentum &amp; per dilectionem Dei semper
+              <lb ed="#D" n="111"/>per seuerans in gratia recuperarer totam gratiam
+              <lb ed="#D" n="112"/>amissam ratione venialium: &amp; sic illa diminutio est
+              <lb ed="#D" n="113"/>vana &amp; ficta. Et ista sint satis de primo modo
+              dimi<lb ed="#D" n="114" break="no"/>nutionis, de secundo autem quia nunc non vacat
+              <lb ed="#D" n="115"/>alias disputabimus. Et ista sufficiant pro hac
+              rele<lb ed="#D" n="116" break="no"/>ctione.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
